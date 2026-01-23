@@ -31,7 +31,6 @@ p {
 }
 
 /* ordem das regras */
-
 h2 {
   border-bottom: 2px solid red;
 }
@@ -45,7 +44,15 @@ h2 {
 }
 
 /* Nome de cores */
-
 .color-name {
   color: crimson;
+}
+
+/* Hex */
+.hex {
+  color: #55a398;
+}
+
+.hex-2 {
+  color: #6592ab;
 }
