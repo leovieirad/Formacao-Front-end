@@ -119,7 +119,6 @@ bg-2 {
 }
 
 /* BG image */
-
 .bg-image {
   background-image: url("../img/_image.webp");
   padding: 10px;
@@ -186,7 +185,6 @@ bg-2 {
 }
 
 /*  Padding com width */
-
 .without-border-box {
   background-color: #444;
   color: #fff;
@@ -200,4 +198,15 @@ bg-2 {
   width: 400px;
   padding: 50px;
   box-sizing: border-box;
+}
+
+/* Border */
+.border {
+  border: 5px solid red;
+  padding: 10px;
+}
+
+.border-2 {
+  border: 2px dotted #931;
+  padding: 25px;
 }
