@@ -162,3 +162,13 @@ bg-2 {
   background-color: #222;
   padding: 20px;
 }
+
+/* Padding individual */
+.padding-individual {
+  background-color: #222;
+  color: #fff;
+  padding-top: 5px;
+  padding-left: 10px;
+  padding-right: 20px;
+  padding-bottom: 40px;
+}
