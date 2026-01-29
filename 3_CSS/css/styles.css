@@ -278,3 +278,17 @@ bg-2 {
   width: 300px;
   border: 1px solid red;
 }
+
+/* Text decoration */
+.underline {
+  text-decoration: underline;
+}
+
+.line-through {
+  text-decoration: line-through;
+}
+
+.remove-underline {
+  text-decoration: none;
+  color: red;
+}
