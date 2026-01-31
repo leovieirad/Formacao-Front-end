@@ -292,3 +292,12 @@ bg-2 {
   text-decoration: none;
   color: red;
 }
+
+/* text transform */
+.upper {
+  text-transform: uppercase;
+}
+
+.lower {
+  text-transform: lowercase;
+}
