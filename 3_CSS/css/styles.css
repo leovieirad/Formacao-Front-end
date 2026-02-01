@@ -444,11 +444,21 @@ bg-2 {
 
 /* Fixed */
 .fixed {
-  width: 300px;
-  height: 300px;
+  width: 100px;
+  height: 100px;
   background-color: #851;
   border: 1px solid blue;
   position: fixed;
   top: 50px;
   right: 100px;
+}
+
+/* sticky */
+.sticky {
+  width: 100px;
+  height: 100px;
+  background-color: #994;
+  border: 1px solid green;
+  position: sticky;
+  top: 10px;
 }
