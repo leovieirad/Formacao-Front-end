@@ -2,6 +2,7 @@
 <html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Venda seu carro</title>
     <link rel="stylesheet" href="css/styles.css" />
@@ -18,7 +19,7 @@
         <div class="form-body">
           <h1 class="form-title">Venda fácil seu carro!</h1>
           <p>
-            Descreva as características e marque os opicionais que ele possui
+            Descreva as características e marque os opcionais que ele possui
           </p>
           <form>
             <div class="box-input">
@@ -27,8 +28,8 @@
               >
               <input
                 type="text"
-                id="title"
                 name="title"
+                id="title"
                 class="block"
                 placeholder="Um título para anunciar seu carro"
                 minlength="1"
@@ -38,12 +39,12 @@
             </div>
             <div class="box-input">
               <label for="price"
-                >Preço do anúncio <span class="required-field">*</span></label
+                >Preço <span class="required-field">*</span></label
               >
               <input
                 type="number"
-                id="price"
                 name="price"
+                id="price"
                 class="block"
                 placeholder="Defina o preço"
                 required
@@ -54,10 +55,10 @@
                 >Descrição <span class="required-field">*</span></label
               >
               <textarea
-                id="description"
                 name="description"
+                id="description"
                 class="block"
-                placeholder="Descreva as características do seu carro"
+                placeholder="Aqui você coloca os detalhes do veículo, por exemplo: se ele tem algum arranhão"
               ></textarea>
             </div>
             <div class="box-input">
@@ -66,10 +67,10 @@
               >
               <input
                 type="text"
-                id="brand"
                 name="brand"
+                id="brand"
                 class="block"
-                placeholder="Diigite a marca do seu carro"
+                placeholder="Digite a marca do veículo"
                 required
               />
             </div>
@@ -79,10 +80,10 @@
               >
               <input
                 type="text"
-                id="model"
                 name="model"
+                id="model"
                 class="block"
-                placeholder="Diigite o modelo do seu carro"
+                placeholder="Digite o modelo do veículo"
                 required
               />
             </div>
@@ -92,10 +93,22 @@
               >
               <input
                 type="number"
-                id="mileage"
                 name="mileage"
+                id="mileage"
                 class="block"
-                placeholder="Diigite a kilometragem do seu carro"
+                placeholder="Digite a kilometragem do veículo"
+                required
+              />
+            </div>
+            <div class="box-input">
+              <label for="purchase_date"
+                >Data de compra <span class="required-field">*</span></label
+              >
+              <input
+                type="date"
+                name="purchase_date"
+                id="purchase_date"
+                class="block"
                 required
               />
             </div>
@@ -108,7 +121,7 @@
             </div>
             <div class="optional-box">
               <p>Opcionais</p>
-              <ul class="optioal-list">
+              <ul class="optional-list">
                 <li>
                   <input
                     type="checkbox"
@@ -143,7 +156,7 @@
               </ul>
             </div>
             <div class="optional-box">
-              <ul class="optioal-list">
+              <ul class="optional-list">
                 <li>
                   <input
                     type="checkbox"
@@ -169,16 +182,16 @@
                     name="optional[]"
                     value="smartphone"
                   />
-                  <label for="smartphone">Integração com celular</label>
+                  <label for="smartphone">Integração com Celular</label>
                 </li>
                 <li>
                   <input
                     type="checkbox"
-                    id="lether_seat"
+                    id="leather_seat"
                     name="optional[]"
-                    value="lether_seat"
+                    value="leather_seat"
                   />
-                  <label for="lether_seat">Banco de Couro</label>
+                  <label for="leather_seat">Banco de Couro</label>
                 </li>
               </ul>
             </div>
