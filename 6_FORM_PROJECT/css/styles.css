@@ -34,11 +34,16 @@ input {
   width: 400px;
 }
 
+textarea,
 input[type="text"],
 input[type="number"],
 input[type="file"],
 input[type="date"] {
   width: 400px;
+}
+
+textarea {
+  padding: 10px 5px;
 }
 
 /* page header */
