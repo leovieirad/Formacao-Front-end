@@ -14,4 +14,18 @@ body {
   display: flex;
   background-color: #ccc;
   flex-direction: column;
+  margin-bottom: 20px;
+}
+
+/* 3 - wrap */
+.wrap {
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.box {
+  width: 33%;
+  height: 40px;
+  border: 5px solid red;
 }
