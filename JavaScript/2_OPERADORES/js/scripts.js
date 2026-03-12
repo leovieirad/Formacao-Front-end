@@ -37,3 +37,8 @@ console.log("Testando a \tquebra de tabulação");
 // 6 - Concatenação
 console.log("Olá " + "Mundo! " + "tudo" + "bem?");
 console.log(`Olá` + ` Mundo! ` + `tudo` + ` bem?`);
+
+// 7 - Template strings
+console.log(`A soma de 2 + 2 é: ${2 + 2}`);
+
+console.log(`Podemos executar qualquer coisa aqui: ${console.log("teste")}`);
