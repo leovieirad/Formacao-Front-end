@@ -32,5 +32,8 @@
 // 5 - Símbolos especiais em strings
 console.log("Testando a \nquebra de linha");
 
-console.log('Testando a \tquebra de tabulação');
+console.log("Testando a \tquebra de tabulação");
 
+// 6 - Concatenação
+console.log("Olá " + "Mundo! " + "tudo" + "bem?");
+console.log(`Olá` + ` Mundo! ` + `tudo` + ` bem?`);
