@@ -29,25 +29,36 @@
 // console.log(typeof "Mais um texto");
 // console.log(typeof `13`);
 
-// 5 - Símbolos especiais em strings
-console.log("Testando a \nquebra de linha");
+// // 5 - Símbolos especiais em strings
+// console.log("Testando a \nquebra de linha");
 
-console.log("Testando a \tquebra de tabulação");
+// console.log("Testando a \tquebra de tabulação");
 
-// 6 - Concatenação
-console.log("Olá " + "Mundo! " + "tudo" + "bem?");
-console.log(`Olá` + ` Mundo! ` + `tudo` + ` bem?`);
+// // 6 - Concatenação
+// console.log("Olá " + "Mundo! " + "tudo" + "bem?");
+// console.log(`Olá` + ` Mundo! ` + `tudo` + ` bem?`);
 
-// 7 - Template strings
-console.log(`A soma de 2 + 2 é: ${2 + 2}`);
+// // 7 - Template strings
+// console.log(`A soma de 2 + 2 é: ${2 + 2}`);
 
-console.log(`Podemos executar qualquer coisa aqui: ${console.log("teste")}`);
+// console.log(`Podemos executar qualquer coisa aqui: ${console.log("teste")}`);
 
-// 8 - Boolean
-console.log(true); 
+// // 8 - Boolean
+// console.log(true);
 
-console.log(5 > 20);
+// console.log(5 > 20);
 
-console.log(30 > 10);
+// console.log(30 > 10);
 
-console.log(typeof false);
+// console.log(typeof false);
+
+// 9 - Comparações
+console.log(5 <= 5);
+
+console.log(5 < 5);
+
+console.log(10 == 10);
+
+console.log(10 == 9);
+
+console.log(10 != 9);
