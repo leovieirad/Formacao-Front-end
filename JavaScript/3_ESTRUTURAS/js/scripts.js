@@ -47,8 +47,15 @@ console.log(_teste, $teste);
 // console.log(`Você tem ${age} anos.`);
 
 // 4 - alert
-alert("Testando");
+// alert("Testando");
 
-const z = 10;
+// const z = 10;
 
-alert(`O número é ${z}`);
+// alert(`O número é ${z}`);
+
+// 5 - Math
+console.log(Math.max(5, 2, 10));
+
+console.log(Math.floor(5.14));
+
+console.log(Math.ceil(5.14));
