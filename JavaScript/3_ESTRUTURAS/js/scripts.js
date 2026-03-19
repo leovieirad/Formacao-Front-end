@@ -54,15 +54,34 @@ console.log(_teste, $teste);
 // alert(`O número é ${z}`);
 
 // 5 - Math
-console.log(Math.max(5, 2, 10));
+// console.log(Math.max(5, 2, 10));
 
-console.log(Math.floor(5.14));
+// console.log(Math.floor(5.14));
 
-console.log(Math.ceil(5.14));
+// console.log(Math.ceil(5.14));
 
-// 6 - console
-console.log("teste!");
+// // 6 - console
+// console.log("teste!");
 
-console.error("erro!");
+// console.error("erro!");
 
-console.warn("cuidado!");
+// console.warn("cuidado!");
+
+// 7 - if
+const m = 10;
+
+if (m > 5) {
+  console.log("m é maior que 5");
+}
+
+const user = "João";
+
+if (user != "João") {
+  console.log("Usuário não é João");
+}
+
+if (user === "Maria") {
+  console.log("Olá Maria!");
+}
+
+console.log(user === "João", user === "Maria");
