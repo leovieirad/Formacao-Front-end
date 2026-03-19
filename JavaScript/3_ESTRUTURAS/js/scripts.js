@@ -85,3 +85,21 @@ if (user === "Maria") {
 }
 
 console.log(user === "João", user === "Maria");
+
+// 8 - else
+const loggedIn = false;
+
+if (loggedIn) {
+  console.log("Usuário está logado");
+} else {
+  console.log("Usuário não está logado");
+}
+
+const q = 10;
+const w = 25;
+
+if (q > 5 && w > 20) {
+  console.log("Números mais altos");
+} else {
+  console.log("Números mais baixos");
+}
