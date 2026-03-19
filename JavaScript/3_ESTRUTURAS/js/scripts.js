@@ -68,58 +68,74 @@ console.log(_teste, $teste);
 // console.warn("cuidado!");
 
 // 7 - if
-const m = 10;
+// const m = 10;
 
-if (m > 5) {
-  console.log("m é maior que 5");
+// if (m > 5) {
+//   console.log("m é maior que 5");
+// }
+
+// const user = "João";
+
+// if (user != "João") {
+//   console.log("Usuário não é João");
+// }
+
+// if (user === "Maria") {
+//   console.log("Olá Maria!");
+// }
+
+// console.log(user === "João", user === "Maria");
+
+// // 8 - else
+// const loggedIn = false;
+
+// if (loggedIn) {
+//   console.log("Usuário está logado");
+// } else {
+//   console.log("Usuário não está logado");
+// }
+
+// const q = 10;
+// const w = 25;
+
+// if (q > 5 && w > 20) {
+//   console.log("Números mais altos");
+// } else {
+//   console.log("Números mais baixos");
+// }
+
+// // 9 - else if
+// if (1 > 2) {
+//   console.log("Teste");
+// } else if (2 > 3) {
+//   console.log("Teste 2");
+// } else if (5 > 1) {
+//   console.log("Agora sim!");
+// }
+
+// const userName = "Matheus";
+// const userAge = 31;
+
+// if (userName === "José") {
+//   console.log("Bem vindo José!");
+// } else if (userName === "Matheus" && userAge === 31) {
+//   console.log("Olá Matheus! você tem 31 anos!");
+// } else {
+//   console.log("Nenhuma condição aceita!");
+// }
+
+// 10 - while
+
+let p = 0;
+
+while (p < 5) {
+  console.log(`Repetindo ${p}`);
+  p = p + 1;
 }
 
-const user = "João";
+// loop infinito
+let x = 10;
 
-if (user != "João") {
-  console.log("Usuário não é João");
-}
-
-if (user === "Maria") {
-  console.log("Olá Maria!");
-}
-
-console.log(user === "João", user === "Maria");
-
-// 8 - else
-const loggedIn = false;
-
-if (loggedIn) {
-  console.log("Usuário está logado");
-} else {
-  console.log("Usuário não está logado");
-}
-
-const q = 10;
-const w = 25;
-
-if (q > 5 && w > 20) {
-  console.log("Números mais altos");
-} else {
-  console.log("Números mais baixos");
-}
-
-// 9 - else if
-if (1 > 2) {
-  console.log("Teste");
-} else if (2 > 3) {
-  console.log("Teste 2");
-} else if (5 > 1) {
-  console.log("Agora sim!");
-}
-
-const userName = "Matheus";
-const userAge = 31;
-
-if (userName === "José") {
-  console.log("Bem vindo José!");
-} else if (userName === "Matheus" && userAge === 31) {
-  console.log("Olá Matheus! você tem 31 anos!");
-} else {
-  console.log("Nenhuma condição aceita!");
+while (x > 5) {
+  console.log(`Imprimindo ${x}`);
 }
