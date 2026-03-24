@@ -247,3 +247,21 @@ function escopoAninhado() {
 escopoAninhado();
 
 console.log(m);
+
+// 5 - arrow function
+const testeArrow = () => {
+  console.log("Esta é uma arrow function");
+};
+
+testeArrow();
+
+const parOuImpar = (n) => {
+  if (n & (2 === 0)) {
+    console.log("Par");
+    return;
+  }
+};
+
+parOuImpar(5);
+
+parOuImpar(10);
