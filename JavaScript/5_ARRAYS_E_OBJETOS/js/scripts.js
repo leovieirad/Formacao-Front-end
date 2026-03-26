@@ -8,3 +8,23 @@ console.log(typeof lista);
 const items = ["Leo", true, 2, 4.12, []];
 
 console.log(items);
+
+// 2 - mais sobre arrays
+const arr = ["a", "b", "c", "d", "e"];
+
+console.log(arr[0])
+
+console.log(arr[2])
+
+console.log(arr[83])
+
+// 3 - propriedades
+const numbers = [5, 3, 4];
+
+console.log(numbers.length);
+
+console.log(numbers["length"]);
+
+const myName = "Leo";
+
+console.log(myName.length);
