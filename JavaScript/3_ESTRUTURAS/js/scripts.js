@@ -385,16 +385,34 @@ untilTen(100, 7);
 
 // run();
 
-function factorial(x){
-  if(x === 0){
-    return 1
-  }else {
-    return x * factorial(x-1);
+function factorial(x) {
+  if (x === 0) {
+    return 1;
+  } else {
+    return x * factorial(x - 1);
   }
 }
 
-const num = 6
+const num = 6;
 
 const result = factorial(num);
 
 console.log(`O fatorial de ${num} é ${result}`);
+
+// 6 - criando e deletando propriedades
+const car = {
+  engine: 2.0,
+  brand: "VW",
+  model: "Tiguan",
+  km: 20000,
+};
+
+console.log(car);
+
+car.doors = 4;
+
+console.log(car);
+
+delete car.km;
+
+console.log(car);
