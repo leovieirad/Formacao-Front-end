@@ -12,11 +12,11 @@ console.log(items);
 // 2 - mais sobre arrays
 const arr = ["a", "b", "c", "d", "e"];
 
-console.log(arr[0])
+console.log(arr[0]);
 
-console.log(arr[2])
+console.log(arr[2]);
 
-console.log(arr[83])
+console.log(arr[83]);
 
 // 3 - propriedades
 const numbers = [5, 3, 4];
@@ -28,3 +28,18 @@ console.log(numbers["length"]);
 const myName = "Leo";
 
 console.log(myName.length);
+
+// 4 - métodos
+const otherNumbers = [1, 2, 3];
+
+const allNumbers = numbers.concat(otherNumbers);
+
+console.log(allNumbers);
+
+const text = "algum texto";
+
+console.log(text.toUpperCase());
+
+console.log(typeof text.toUpperCase());
+
+console.log(text.indexOf("g"))
