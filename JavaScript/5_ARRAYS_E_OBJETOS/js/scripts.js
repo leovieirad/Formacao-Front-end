@@ -65,3 +65,26 @@ const users = ["Matheus", "João", "Maria", "Miguel"];
 for (let i = 0; i < users.length; i++) {
   console.log(`Listando o usuário: ${users[i]}`);
 }
+
+// 11 - push e pop
+const array = ["a", "b", "c"];
+
+array.push("d");
+
+console.log(array);
+
+console.log(array.length);
+
+array.pop();
+
+console.log(array);
+
+const intemRemovido = array.pop();
+
+console.log(intemRemovido);
+
+console.log(array);
+
+array.push("z", "x", "y");
+
+console.log(array);
