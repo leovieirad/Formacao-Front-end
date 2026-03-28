@@ -1,60 +1,67 @@
-// 1 - arrays
-const lista = [1, 2, 3, 4, 5];
+// // 1 - arrays
+// const lista = [1, 2, 3, 4, 5];
 
-console.log(lista);
+// console.log(lista);
 
-console.log(typeof lista);
+// console.log(typeof lista);
 
-const items = ["Leo", true, 2, 4.12, []];
+// const items = ["Leo", true, 2, 4.12, []];
 
-console.log(items);
+// console.log(items);
 
-// 2 - mais sobre arrays
-const arr = ["a", "b", "c", "d", "e"];
+// // 2 - mais sobre arrays
+// const arr = ["a", "b", "c", "d", "e"];
 
-console.log(arr[0]);
+// console.log(arr[0]);
 
-console.log(arr[2]);
+// console.log(arr[2]);
 
-console.log(arr[83]);
+// console.log(arr[83]);
 
-// 3 - propriedades
-const numbers = [5, 3, 4];
+// // 3 - propriedades
+// const numbers = [5, 3, 4];
 
-console.log(numbers.length);
+// console.log(numbers.length);
 
-console.log(numbers["length"]);
+// console.log(numbers["length"]);
 
-const myName = "Leo";
+// const myName = "Leo";
 
-console.log(myName.length);
+// console.log(myName.length);
 
-// 4 - métodos
-const otherNumbers = [1, 2, 3];
+// // 4 - métodos
+// const otherNumbers = [1, 2, 3];
 
-const allNumbers = numbers.concat(otherNumbers);
+// const allNumbers = numbers.concat(otherNumbers);
 
-console.log(allNumbers);
+// console.log(allNumbers);
 
-const text = "algum texto";
+// const text = "algum texto";
 
-console.log(text.toUpperCase());
+// console.log(text.toUpperCase());
 
-console.log(typeof text.toUpperCase());
+// console.log(typeof text.toUpperCase());
 
-console.log(text.indexOf("g"));
+// console.log(text.indexOf("g"));
 
-// 5 - objetos
-const person = {
-  name: "Leo",
-  age: 21,
-  job: "Programador",
-};
+// // 5 - objetos
+// const person = {
+//   name: "Leo",
+//   age: 21,
+//   job: "Programador",
+// };
 
-console.log(person);
+// console.log(person);
 
-console.log(person.name);
+// console.log(person.name);
 
-console.log(person.name.length);
+// console.log(person.name.length);
 
-console.log(typeof person);
+// console.log(typeof person);
+
+// 10 - loop em array
+const users = ["Matheus", "João", "Maria", "Miguel"];
+
+for (let i = 0; i < users.length; i++) {
+  console.log(`Listando o usuário: ${users[i]}`);
+}
