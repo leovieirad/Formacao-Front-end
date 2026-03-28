@@ -103,3 +103,18 @@ letters.unshift("p", "q", "r");
 letters.unshift("z");
 
 console.log(letters);
+
+// 13 - indexOf e lastIndexOf
+const myElements = ["Morango", "Banana", "Uva", "Banana"];
+
+console.log(myElements.indexOf("Uva"));
+console.log(myElements.indexOf("Banana"));
+
+console.log(myElements[2]);
+console.log(myElements[myElements.indexOf("Banana")]);
+
+console.log(myElements.lastIndexOf("Banana"));
+
+console.log(myElements.indexOf("Abacaxi"));
+
+console.log(myElements.lastIndexOf("Abacaxi"));
