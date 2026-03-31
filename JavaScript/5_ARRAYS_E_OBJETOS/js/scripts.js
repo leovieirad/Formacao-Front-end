@@ -167,3 +167,10 @@ console.log(brands.includes("Reebok"));
 if (brands.includes("Nike")) {
   console.log("A marca Nike está presente na lista de marcas");
 }
+
+// 17 - reverse
+const reverseTest = [1, 2, 3, 4, 5];
+
+reverseTest.reverse();
+
+console.log(reverseTest);
