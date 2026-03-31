@@ -156,3 +156,14 @@ const posts = [
 posts.forEach((post) => {
   console.log(`Exibindo post: ${post.title} da categoria: ${post.category}`);
 });
+
+// 16 - includes
+const brands = ["Nike", "Adidas", "Puma"];
+
+console.log(brands.includes("Adidas"));
+
+console.log(brands.includes("Reebok"));
+
+if (brands.includes("Nike")) {
+  console.log("A marca Nike está presente na lista de marcas");
+}
