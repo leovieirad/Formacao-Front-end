@@ -118,3 +118,24 @@ console.log(myElements.lastIndexOf("Banana"));
 console.log(myElements.indexOf("Abacaxi"));
 
 console.log(myElements.lastIndexOf("Abacaxi"));
+
+// 14 - slice
+const testSlice = ["a", "b", "c", "d", "e", "f"];
+
+const subArray = testSlice.slice(2, 4);
+
+console.log(subArray);
+
+console.log(testSlice);
+
+const subArray2 = testSlice.slice(2, 4 + 1);
+
+console.log(subArray2);
+
+const subArray3 = testSlice.slice(10, 20);
+
+console.log(subArray3);
+
+const subArray4 = testSlice.slice(2);
+
+console.log(subArray4);
