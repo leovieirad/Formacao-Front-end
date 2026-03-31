@@ -60,82 +60,99 @@
 // console.log(typeof person);
 
 // 10 - loop em array
-const users = ["Matheus", "João", "Maria", "Miguel"];
+// const users = ["Matheus", "João", "Maria", "Miguel"];
 
-for (let i = 0; i < users.length; i++) {
-  console.log(`Listando o usuário: ${users[i]}`);
-}
+// for (let i = 0; i < users.length; i++) {
+//   console.log(`Listando o usuário: ${users[i]}`);
+// }
 
-// 11 - push e pop
-const array = ["a", "b", "c"];
+// // 11 - push e pop
+// const array = ["a", "b", "c"];
 
-array.push("d");
+// array.push("d");
 
-console.log(array);
+// console.log(array);
 
-console.log(array.length);
+// console.log(array.length);
 
-array.pop();
+// array.pop();
 
-console.log(array);
+// console.log(array);
 
-const intemRemovido = array.pop();
+// const intemRemovido = array.pop();
 
-console.log(intemRemovido);
+// console.log(intemRemovido);
 
-console.log(array);
+// console.log(array);
 
-array.push("z", "x", "y");
+// array.push("z", "x", "y");
 
-console.log(array);
+// console.log(array);
 
-// 12 - shift e unshift
-const letters = ["a", "b", "c"];
+// // 12 - shift e unshift
+// const letters = ["a", "b", "c"];
 
-const letter = letters.shift();
+// const letter = letters.shift();
 
-console.log(letter);
+// console.log(letter);
 
-console.log(letters);
+// console.log(letters);
 
-letters.unshift("p", "q", "r");
+// letters.unshift("p", "q", "r");
 
-letters.unshift("z");
+// letters.unshift("z");
 
-console.log(letters);
+// console.log(letters);
 
-// 13 - indexOf e lastIndexOf
-const myElements = ["Morango", "Banana", "Uva", "Banana"];
+// // 13 - indexOf e lastIndexOf
+// const myElements = ["Morango", "Banana", "Uva", "Banana"];
 
-console.log(myElements.indexOf("Uva"));
-console.log(myElements.indexOf("Banana"));
+// console.log(myElements.indexOf("Uva"));
+// console.log(myElements.indexOf("Banana"));
 
-console.log(myElements[2]);
-console.log(myElements[myElements.indexOf("Banana")]);
+// console.log(myElements[2]);
+// console.log(myElements[myElements.indexOf("Banana")]);
 
-console.log(myElements.lastIndexOf("Banana"));
+// console.log(myElements.lastIndexOf("Banana"));
 
-console.log(myElements.indexOf("Abacaxi"));
+// console.log(myElements.indexOf("Abacaxi"));
 
-console.log(myElements.lastIndexOf("Abacaxi"));
+// console.log(myElements.lastIndexOf("Abacaxi"));
 
-// 14 - slice
-const testSlice = ["a", "b", "c", "d", "e", "f"];
+// // 14 - slice
+// const testSlice = ["a", "b", "c", "d", "e", "f"];
 
-const subArray = testSlice.slice(2, 4);
+// const subArray = testSlice.slice(2, 4);
 
-console.log(subArray);
+// console.log(subArray);
 
-console.log(testSlice);
+// console.log(testSlice);
 
-const subArray2 = testSlice.slice(2, 4 + 1);
+// const subArray2 = testSlice.slice(2, 4 + 1);
 
-console.log(subArray2);
+// console.log(subArray2);
 
-const subArray3 = testSlice.slice(10, 20);
+// const subArray3 = testSlice.slice(10, 20);
 
-console.log(subArray3);
+// console.log(subArray3);
 
-const subArray4 = testSlice.slice(2);
+// const subArray4 = testSlice.slice(2);
 
-console.log(subArray4);
+// console.log(subArray4);
+
+// 15 - foreach
+const numbers = [1, 2, 3, 4, 5];
+
+numbers.forEach((numero) => {
+  console.log(`O número é: ${numero}`);
+});
+
+const posts = [
+  { title: "Primeiro post", category: "JavaScript" },
+  { title: "Segundo post", category: "HTML" },
+  { title: "Terceiro post", category: "CSS" },
+];
+
+posts.forEach((post) => {
+  console.log(`Exibindo post: ${post.title} da categoria: ${post.category}`);
+});
