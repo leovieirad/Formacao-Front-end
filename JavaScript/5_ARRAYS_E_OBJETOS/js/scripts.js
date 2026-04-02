@@ -275,3 +275,10 @@ const myList = ["Avião", "Carro", "Barco", "Moto"];
 const [veiculoA, veiculoB, veiculoC] = myList;
 
 console.log(veiculoA, veiculoB, veiculoC);
+
+// 27 - JSON
+const myJson =
+  '{"name": "Leo", "age": 21, "skills": ["JavaScript", "HTML", "CSS"]}';
+
+console.log(myJson);
+console.log(typeof myJson);
