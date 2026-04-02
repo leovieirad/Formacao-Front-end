@@ -251,3 +251,20 @@ const somaInfinita2 = (...args) => {
 console.log(somaInfinita2(1, 2, 3));
 
 console.log(somaInfinita2(1, 2, 3, 4, 5, 6, 7, 8, 9, 10));
+
+// 25 - destructuring em objetos
+const userDetails = {
+  firstName: "Leo",
+  lastName: "Vieira",
+  age: 21,
+  job: "Programador",
+};
+
+const { firstName, lastName, age, job } = userDetails;
+
+console.log(firstName, lastName, age, job);
+
+// renomear variaveis
+const { firstName: primeiroNome } = userDetails;
+
+console.log(firstName);
