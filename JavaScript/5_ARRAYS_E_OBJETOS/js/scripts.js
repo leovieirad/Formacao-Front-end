@@ -216,3 +216,8 @@ const itensParaComprar = ["Leite", "Pão", "Ovos"];
 const fraseDeCompra = `Preciso comprar ${itensParaComprar.join(", ")}.`;
 
 console.log(fraseDeCompra);
+
+// 22 - repeat
+const palavra = "Testando ";
+
+console.log(palavra.repeat(5));
