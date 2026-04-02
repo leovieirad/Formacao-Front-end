@@ -176,63 +176,78 @@
 // console.log(reverseTest);
 
 // 18 - trim
-const trimTest = " testando \n ";
+// const trimTest = " testando \n ";
 
-console.log(trimTest);
+// console.log(trimTest);
 
-console.log(trimTest.trim());
+// console.log(trimTest.trim());
 
-console.log(trimTest.length);
+// console.log(trimTest.length);
 
-console.log(trimTest.trim().length);
+// console.log(trimTest.trim().length);
 
-// 19 - padstart
-const testePadStart = "1";
+// // 19 - padstart
+// const testePadStart = "1";
 
-const newNumber = testePadStart.padStart(4, "0");
+// const newNumber = testePadStart.padStart(4, "0");
 
-console.log(testePadStart);
+// console.log(testePadStart);
 
-console.log(newNumber);
+// console.log(newNumber);
 
-const testePadEnd = newNumber.padEnd(10, "0");
+// const testePadEnd = newNumber.padEnd(10, "0");
 
-console.log(testePadEnd);
+// console.log(testePadEnd);
 
-// 20 - split
-const frase = "O rato roeu a roupa do rei de Roma";
+// // 20 - split
+// const frase = "O rato roeu a roupa do rei de Roma";
 
-const arrayDaFrase = frase.split(" ");
+// const arrayDaFrase = frase.split(" ");
 
-console.log(arrayDaFrase);
+// console.log(arrayDaFrase);
 
-// 21 - join
-const fraseDeNovo = arrayDaFrase.join(" ");
+// // 21 - join
+// const fraseDeNovo = arrayDaFrase.join(" ");
 
-console.log(fraseDeNovo);
+// console.log(fraseDeNovo);
 
-const itensParaComprar = ["Leite", "Pão", "Ovos"];
+// const itensParaComprar = ["Leite", "Pão", "Ovos"];
 
-const fraseDeCompra = `Preciso comprar ${itensParaComprar.join(", ")}.`;
+// const fraseDeCompra = `Preciso comprar ${itensParaComprar.join(", ")}.`;
 
-console.log(fraseDeCompra);
+// console.log(fraseDeCompra);
 
-// 22 - repeat
-const palavra = "Testando ";
+// // 22 - repeat
+// const palavra = "Testando ";
 
-console.log(palavra.repeat(5));
+// console.log(palavra.repeat(5));
 
-// 23 - rest operator
+// // 23 - rest operator
 
-const somaInfinita = (...args) => {
+// const somaInfinita = (...args) => {
+//   let total = 0;
+
+//   for (let i = 0; i < args.length; i++) {
+//     total += args[i];
+//   }
+//   return total;
+// };
+
+// console.log(somaInfinita(1, 2, 3));
+
+// console.log(somaInfinita(1, 2, 3, 4, 5, 6, 7, 8, 9, 10));
+
+// 24 - for of
+const somaInfinita2 = (...args) => {
   let total = 0;
 
-  for (let i = 0; i < args.length; i++) {
-    total += args[i];
+  for (num of args) {
+    total += num;
   }
+
   return total;
 };
 
-console.log(somaInfinita(1, 2, 3));
+console.log(somaInfinita2(1, 2, 3));
 
-console.log(somaInfinita(1, 2, 3, 4, 5, 6, 7, 8, 9, 10));
+console.log(somaInfinita2(1, 2, 3, 4, 5, 6, 7, 8, 9, 10));
