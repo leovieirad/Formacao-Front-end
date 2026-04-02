@@ -205,3 +205,14 @@ const frase = "O rato roeu a roupa do rei de Roma";
 const arrayDaFrase = frase.split(" ");
 
 console.log(arrayDaFrase);
+
+// 21 - join
+const fraseDeNovo = arrayDaFrase.join(" ");
+
+console.log(fraseDeNovo);
+
+const itensParaComprar = ["Leite", "Pão", "Ovos"];
+
+const fraseDeCompra = `Preciso comprar ${itensParaComprar.join(", ")}.`;
+
+console.log(fraseDeCompra);
