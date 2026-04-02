@@ -141,36 +141,48 @@
 // console.log(subArray4);
 
 // 15 - foreach
-const numbers = [1, 2, 3, 4, 5];
+// const numbers = [1, 2, 3, 4, 5];
 
-numbers.forEach((numero) => {
-  console.log(`O número é: ${numero}`);
-});
+// numbers.forEach((numero) => {
+//   console.log(`O número é: ${numero}`);
+// });
 
-const posts = [
-  { title: "Primeiro post", category: "JavaScript" },
-  { title: "Segundo post", category: "HTML" },
-  { title: "Terceiro post", category: "CSS" },
-];
+// const posts = [
+//   { title: "Primeiro post", category: "JavaScript" },
+//   { title: "Segundo post", category: "HTML" },
+//   { title: "Terceiro post", category: "CSS" },
+// ];
 
-posts.forEach((post) => {
-  console.log(`Exibindo post: ${post.title} da categoria: ${post.category}`);
-});
+// posts.forEach((post) => {
+//   console.log(`Exibindo post: ${post.title} da categoria: ${post.category}`);
+// });
 
-// 16 - includes
-const brands = ["Nike", "Adidas", "Puma"];
+// // 16 - includes
+// const brands = ["Nike", "Adidas", "Puma"];
 
-console.log(brands.includes("Adidas"));
+// console.log(brands.includes("Adidas"));
 
-console.log(brands.includes("Reebok"));
+// console.log(brands.includes("Reebok"));
 
-if (brands.includes("Nike")) {
-  console.log("A marca Nike está presente na lista de marcas");
-}
+// if (brands.includes("Nike")) {
+//   console.log("A marca Nike está presente na lista de marcas");
+// }
 
-// 17 - reverse
-const reverseTest = [1, 2, 3, 4, 5];
+// // 17 - reverse
+// const reverseTest = [1, 2, 3, 4, 5];
 
-reverseTest.reverse();
+// reverseTest.reverse();
 
-console.log(reverseTest);
+// console.log(reverseTest);
+
+// 18 - trim
+const trimTest = " testando \n ";
+
+console.log(trimTest);
+
+console.log(trimTest.trim());
+
+console.log(trimTest.length);
+
+console.log(trimTest.trim().length);
+ 
