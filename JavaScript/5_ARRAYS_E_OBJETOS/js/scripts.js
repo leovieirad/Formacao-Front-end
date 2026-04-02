@@ -268,3 +268,10 @@ console.log(firstName, lastName, age, job);
 const { firstName: primeiroNome } = userDetails;
 
 console.log(firstName);
+
+// 26 - destructuring em arrays
+const myList = ["Avião", "Carro", "Barco", "Moto"];
+
+const [veiculoA, veiculoB, veiculoC] = myList;
+
+console.log(veiculoA, veiculoB, veiculoC);
