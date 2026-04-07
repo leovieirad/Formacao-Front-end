@@ -82,3 +82,23 @@ const bulldog = Object.create(cachorro);
 bulldog.raca = "Bulldog";
 
 console.log(bulldog);
+
+// 6 - função como classe - função construtora
+function criarCachorro(nome, raca) {
+  const cachorro = Object.create({});
+
+  cachorro.nome = nome;
+  cachorro.raca = raca;
+
+  return cachorro;
+}
+
+const bob = criarCachorro("Bob", "Vira-lata");
+
+console.log(bob);
+
+const jack = criarCachorro("Jack", "Bulldog");
+
+console.log(jack);
+
+console.log(Object.getPrototypeOf(bob));
