@@ -102,3 +102,13 @@ const jack = criarCachorro("Jack", "Bulldog");
 console.log(jack);
 
 console.log(Object.getPrototypeOf(bob));
+
+//  7 - funções como classe
+function Cachorro(nome, raca) {
+  this.nome = nome;
+  this.raca = raca;
+}
+
+const husky = new Cachorro("Ozyy", "Husky Siberiano");
+
+console.log(husky);
