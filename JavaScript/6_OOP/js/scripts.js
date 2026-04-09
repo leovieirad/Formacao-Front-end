@@ -112,3 +112,12 @@ function Cachorro(nome, raca) {
 const husky = new Cachorro("Ozyy", "Husky Siberiano");
 
 console.log(husky);
+
+// 8 - metodos n funçõ construtora
+Cachorro.prototype.uivar = function () {
+  console.log("Auuuuuuuuuuuuuuuuuuuuuuu!");
+};
+
+console.log(Cachorro.prototype);
+
+husky.uivar();
