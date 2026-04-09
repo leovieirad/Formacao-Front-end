@@ -63,129 +63,150 @@
 
 // console.log(Object.getPrototypeOf(mySecondObject) === myObject);
 
-// 5 - classes basicas
-const cachorro = {
-  raca: null,
-  patas: 4,
-};
+// // 5 - classes basicas
+// const cachorro = {
+//   raca: null,
+//   patas: 4,
+// };
 
-const pastorAlemao = Object.create(cachorro);
+// const pastorAlemao = Object.create(cachorro);
 
-pastorAlemao.raca = "Pastor Alemão";
+// pastorAlemao.raca = "Pastor Alemão";
 
-console.log(pastorAlemao.raca);
+// console.log(pastorAlemao.raca);
 
-console.log(pastorAlemao.patas);
+// console.log(pastorAlemao.patas);
 
-const bulldog = Object.create(cachorro);
+// const bulldog = Object.create(cachorro);
 
-bulldog.raca = "Bulldog";
+// bulldog.raca = "Bulldog";
 
-console.log(bulldog);
+// console.log(bulldog);
 
-// 6 - função como classe - função construtora
-function criarCachorro(nome, raca) {
-  const cachorro = Object.create({});
+// // 6 - função como classe - função construtora
+// function criarCachorro(nome, raca) {
+//   const cachorro = Object.create({});
 
-  cachorro.nome = nome;
-  cachorro.raca = raca;
+//   cachorro.nome = nome;
+//   cachorro.raca = raca;
 
-  return cachorro;
-}
+//   return cachorro;
+// }
 
-const bob = criarCachorro("Bob", "Vira-lata");
+// const bob = criarCachorro("Bob", "Vira-lata");
 
-console.log(bob);
+// console.log(bob);
 
-const jack = criarCachorro("Jack", "Bulldog");
+// const jack = criarCachorro("Jack", "Bulldog");
 
-console.log(jack);
+// console.log(jack);
 
-console.log(Object.getPrototypeOf(bob));
+// console.log(Object.getPrototypeOf(bob));
 
-//  7 - funções como classe
-function Cachorro(nome, raca) {
-  this.nome = nome;
-  this.raca = raca;
-}
+// //  7 - funções como classe
+// function Cachorro(nome, raca) {
+//   this.nome = nome;
+//   this.raca = raca;
+// }
 
-const husky = new Cachorro("Ozyy", "Husky Siberiano");
+// const husky = new Cachorro("Ozyy", "Husky Siberiano");
 
-console.log(husky);
+// console.log(husky);
 
-// 8 - metodos n funçõ construtora
-Cachorro.prototype.uivar = function () {
-  console.log("Auuuuuuuuuuuuuuuuuuuuuuu!");
-};
+// // 8 - metodos n funçõ construtora
+// Cachorro.prototype.uivar = function () {
+//   console.log("Auuuuuuuuuuuuuuuuuuuuuuu!");
+// };
 
-console.log(Cachorro.prototype);
+// console.log(Cachorro.prototype);
 
-husky.uivar();
+// husky.uivar();
 
-// 9 - classe es6
-class CachorroClasse {
-  constructor(nome, raca) {
-    this.nome = nome;
-    this.raca = raca;
+// // 9 - classe es6
+// class CachorroClasse {
+//   constructor(nome, raca) {
+//     this.nome = nome;
+//     this.raca = raca;
+//   }
+// }
+
+// const jeff = new CachorroClasse("Jeff", "Labrador");
+
+// console.log(jeff);
+
+// console.log(Object.getPrototypeOf(jeff));
+
+// // 10 - mais sobre classes
+// class Caminhao {
+//   constructor(eixos, cor) {
+//     this.eixos = eixos;
+//     this.cor = cor;
+//   }
+
+//   descreverCaminhao() {
+//     console.log(
+//       `Este caminhão tem ${this.eixos} eixos e é da cor ${this.cor}.`,
+//     );
+//   }
+// }
+
+// const scania = new Caminhao(6, "vermelho");
+
+// console.log(scania);
+
+// scania.descreverCaminhao();
+
+// Caminhao.motor = 4;
+
+// const c2 = new Caminhao(4, "preto");
+
+// console.log(c2);
+
+// console.log(c2.motor);
+
+// Caminhao.prototype.motor = 4.0;
+
+// const c3 = new Caminhao(6, "azul");
+
+// console.log(c3.motor);
+
+// // 11 = override
+// class Humano {
+//   constructor(nome, idade) {
+//     this.nome = nome;
+//     this.idade = idade;
+//   }
+// }
+
+// const matheus = new Humano("Matheus", 30);
+
+// console.log(matheus);
+
+// console.log(Humano.prototype.idade);
+
+// Humano.prototype.idade = "Não definida"
+
+// console.log(matheus.idade);
+
+// console.log(Humano.prototype.idade);
+
+// 12 - symbol
+class Aviao {
+  constructor(marca, turbinas) {
+    this.marca = marca;
+    this.turbinas = turbinas;
   }
 }
 
-const jeff = new CachorroClasse("Jeff", "Labrador");
+const asas = Symbol();
+const pilotos = Symbol();
 
-console.log(jeff);
+Aviao.prototype[asas] = 2;
+Aviao.prototype[pilotos] = 2;
 
-console.log(Object.getPrototypeOf(jeff));
+const boeing = new Aviao("Boeing", 10);
 
-// 10 - mais sobre classes
-class Caminhao {
-  constructor(eixos, cor) {
-    this.eixos = eixos;
-    this.cor = cor;
-  }
+console.log(boeing);
 
-  descreverCaminhao() {
-    console.log(
-      `Este caminhão tem ${this.eixos} eixos e é da cor ${this.cor}.`,
-    );
-  }
-}
-
-const scania = new Caminhao(6, "vermelho");
-
-console.log(scania);
-
-scania.descreverCaminhao();
-
-Caminhao.motor = 4;
-
-const c2 = new Caminhao(4, "preto");
-
-console.log(c2);
-
-console.log(c2.motor);
-
-Caminhao.prototype.motor = 4.0;
-
-const c3 = new Caminhao(6, "azul");
-
-console.log(c3.motor);
-
-// 11 = override
-class Humano {
-  constructor(nome, idade) {
-    this.nome = nome;
-    this.idade = idade;
-  }
-}
-
-const matheus = new Humano("Matheus", 30);
-
-console.log(matheus);
-
-console.log(Humano.prototype.idade);
-
-Humano.prototype.idade = "Não definida"
-
-console.log(matheus.idade);
-
-console.log(Humano.prototype.idade);
+console.log(boeing[asas]);
+console.log(boeing[pilotos]);
