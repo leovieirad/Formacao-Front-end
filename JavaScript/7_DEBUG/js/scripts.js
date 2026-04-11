@@ -52,3 +52,20 @@ if (c > 5) {
   c = 25;
 }
 
+// 4 - tratamento de dados
+function checkNumber(n) {
+  const result = Number(n);
+
+  if (Number.isNaN(result)) {
+    console.log("O valor não é um número");
+    return;
+  }
+
+  console.log("O valor é um número");
+  return result;
+}
+
+checkNumber(5);
+checkNumber("10");
+checkNumber({});
+checkNumber("teste");
