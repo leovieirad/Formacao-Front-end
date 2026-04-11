@@ -63,109 +63,205 @@
 
 // console.log(Object.getPrototypeOf(mySecondObject) === myObject);
 
-// 5 - classes basicas
-const cachorro = {
-  raca: null,
-  patas: 4,
-};
+// // 5 - classes basicas
+// const cachorro = {
+//   raca: null,
+//   patas: 4,
+// };
 
-const pastorAlemao = Object.create(cachorro);
+// const pastorAlemao = Object.create(cachorro);
 
-pastorAlemao.raca = "Pastor Alemão";
+// pastorAlemao.raca = "Pastor Alemão";
 
-console.log(pastorAlemao.raca);
+// console.log(pastorAlemao.raca);
 
-console.log(pastorAlemao.patas);
+// console.log(pastorAlemao.patas);
 
-const bulldog = Object.create(cachorro);
+// const bulldog = Object.create(cachorro);
 
-bulldog.raca = "Bulldog";
+// bulldog.raca = "Bulldog";
 
-console.log(bulldog);
+// console.log(bulldog);
 
-// 6 - função como classe - função construtora
-function criarCachorro(nome, raca) {
-  const cachorro = Object.create({});
+// // 6 - função como classe - função construtora
+// function criarCachorro(nome, raca) {
+//   const cachorro = Object.create({});
 
-  cachorro.nome = nome;
-  cachorro.raca = raca;
+//   cachorro.nome = nome;
+//   cachorro.raca = raca;
 
-  return cachorro;
+//   return cachorro;
+// }
+
+// const bob = criarCachorro("Bob", "Vira-lata");
+
+// console.log(bob);
+
+// const jack = criarCachorro("Jack", "Bulldog");
+
+// console.log(jack);
+
+// console.log(Object.getPrototypeOf(bob));
+
+// //  7 - funções como classe
+// function Cachorro(nome, raca) {
+//   this.nome = nome;
+//   this.raca = raca;
+// }
+
+// const husky = new Cachorro("Ozyy", "Husky Siberiano");
+
+// console.log(husky);
+
+// // 8 - metodos n funçõ construtora
+// Cachorro.prototype.uivar = function () {
+//   console.log("Auuuuuuuuuuuuuuuuuuuuuuu!");
+// };
+
+// console.log(Cachorro.prototype);
+
+// husky.uivar();
+
+// // 9 - classe es6
+// class CachorroClasse {
+//   constructor(nome, raca) {
+//     this.nome = nome;
+//     this.raca = raca;
+//   }
+// }
+
+// const jeff = new CachorroClasse("Jeff", "Labrador");
+
+// console.log(jeff);
+
+// console.log(Object.getPrototypeOf(jeff));
+
+// // 10 - mais sobre classes
+// class Caminhao {
+//   constructor(eixos, cor) {
+//     this.eixos = eixos;
+//     this.cor = cor;
+//   }
+
+//   descreverCaminhao() {
+//     console.log(
+//       `Este caminhão tem ${this.eixos} eixos e é da cor ${this.cor}.`,
+//     );
+//   }
+// }
+
+// const scania = new Caminhao(6, "vermelho");
+
+// console.log(scania);
+
+// scania.descreverCaminhao();
+
+// Caminhao.motor = 4;
+
+// const c2 = new Caminhao(4, "preto");
+
+// console.log(c2);
+
+// console.log(c2.motor);
+
+// Caminhao.prototype.motor = 4.0;
+
+// const c3 = new Caminhao(6, "azul");
+
+// console.log(c3.motor);
+
+// // 11 = override
+// class Humano {
+//   constructor(nome, idade) {
+//     this.nome = nome;
+//     this.idade = idade;
+//   }
+// }
+
+// const matheus = new Humano("Matheus", 30);
+
+// console.log(matheus);
+
+// console.log(Humano.prototype.idade);
+
+// Humano.prototype.idade = "Não definida"
+
+// console.log(matheus.idade);
+
+// console.log(Humano.prototype.idade);
+
+// 12 - symbol
+class Aviao {
+  constructor(marca, turbinas) {
+    this.marca = marca;
+    this.turbinas = turbinas;
+  }
 }
 
-const bob = criarCachorro("Bob", "Vira-lata");
+const asas = Symbol();
+const pilotos = Symbol();
 
-console.log(bob);
+Aviao.prototype[asas] = 2;
+Aviao.prototype[pilotos] = 2;
 
-const jack = criarCachorro("Jack", "Bulldog");
+const boeing = new Aviao("Boeing", 10);
 
-console.log(jack);
+console.log(boeing);
 
-console.log(Object.getPrototypeOf(bob));
+console.log(boeing[asas]);
+console.log(boeing[pilotos]);
 
-//  7 - funções como classe
-function Cachorro(nome, raca) {
-  this.nome = nome;
-  this.raca = raca;
+// 13 - getter e setter
+class Post {
+  constructor(titulo, descricao, tags) {
+    this.titulo = titulo;
+    this.descricao = descricao;
+    this.tags = tags;
+  }
+
+  get exibirTitulo() {
+    return `Você está lendo: ${this.titulo}`;
+  }
+
+  set adicionarTags(tags) {
+    const tagsArrays = tags.split(", ");
+    this.tags = tagsArrays;
+  }
 }
 
-const husky = new Cachorro("Ozyy", "Husky Siberiano");
+const myPost = new Post("Algum post", "É um post sobre programação");
 
-console.log(husky);
+console.log(myPost);
 
-// 8 - metodos n funçõ construtora
-Cachorro.prototype.uivar = function () {
-  console.log("Auuuuuuuuuuuuuuuuuuuuuuu!");
-};
+console.log(myPost.exibirTitulo);
 
-console.log(Cachorro.prototype);
+myPost.adicionarTags = "programação, javascript, js";
 
-husky.uivar();
+console.log(myPost);
 
-// 9 - classe es6
-class CachorroClasse {
-  constructor(nome, raca) {
+// 14 - herança
+class Mamifero {
+  constructor(patas) {
+    this.patas = patas;
+  }
+}
+
+class Lobo extends Mamifero {
+  constructor(patas, nome) {
+    super(patas, patas);
     this.nome = nome;
-    this.raca = raca;
   }
 }
 
-const jeff = new CachorroClasse("Jeff", "Labrador");
+const shark = new Lobo(4, "Shark");
 
-console.log(jeff);
+console.log(shark);
 
-console.log(Object.getPrototypeOf(jeff));
+// 15 - instanceof
+console.log(shark instanceof Lobo);
 
-// 10 - mais sobre classes
-class Caminhao {
-  constructor(eixos, cor) {
-    this.eixos = eixos;
-    this.cor = cor;
-  }
+console.log(Lobo instanceof Mamifero);
 
-  descreverCaminhao() {
-    console.log(
-      `Este caminhão tem ${this.eixos} eixos e é da cor ${this.cor}.`,
-    );
-  }
-}
+console.log(new Lobo(4, "teste") instanceof Mamifero);
 
-const scania = new Caminhao(6, "vermelho");
-
-console.log(scania);
-
-scania.descreverCaminhao();
-
-Caminhao.motor = 4;
-
-const c2 = new Caminhao(4, "preto");
-
-console.log(c2);
-
-console.log(c2.motor);
-
-Caminhao.prototype.motor = 4.0;
-
-const c3 = new Caminhao(6, "azul");
-
-console.log(c3.motor);
+console.log(new Post("a", "b") instanceof Lobo);
