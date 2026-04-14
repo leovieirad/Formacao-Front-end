@@ -71,8 +71,16 @@ checkNumber({});
 checkNumber("teste");
 
 // 5 - exceptions
-let x = 10
+// let x = 10;
 
-if(x != 11){
-  throw new Error("O valor de x deve ser 11");
+// if (x != 11) {
+//   throw new Error("O valor de x deve ser 11");
+// }
+
+// 6 - try/catch
+try {
+  const soma = x + y;
+} catch (error) {
+  console.log(`Erro no programa: ${error.message}`);
 }
+
