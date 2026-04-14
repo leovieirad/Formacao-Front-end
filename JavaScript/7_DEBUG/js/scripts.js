@@ -84,3 +84,15 @@ try {
   console.log(`Erro no programa: ${error.message}`);
 }
 
+// 7 - finally
+try {
+  const value = checkNumber(1);
+
+  if (!value) {
+    throw new Error("Valores inválidos");
+  }
+} catch (error) {
+  console.log(`Erro: ${error.message}`);
+} finally {
+  console.log("O código foi executado!");
+}
