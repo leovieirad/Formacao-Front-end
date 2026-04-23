@@ -11,3 +11,8 @@ console.log(document.body.childNodes[1].childNodes[1].textContent);
 const listItems = document.getElementsByTagName("li");
 
 console.log(listItems);
+
+// 3 - selecionando elementos por id
+const title = document.getElementById("title");
+
+console.log(title);
