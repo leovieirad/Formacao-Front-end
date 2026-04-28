@@ -75,3 +75,14 @@ firstLink.setAttribute("href", "https://www.google.com");
 console.log(firstLink.getAttribute("href"));
 
 firstLink.setAttribute("target", "_blank");
+
+// 11 - altura e largura
+const footer = document.querySelector("footer");
+
+// Com borda
+console.log(footer.offsetWidth);
+console.log(footer.offsetHeight);
+
+// Sem borda
+console.log(footer.clientWidth);
+console.log(footer.clientHeight);
