@@ -8,7 +8,7 @@
 // console.log(document.body.childNodes[1].childNodes[1].textContent);
 
 // // 2 - selecionando por tag
-// const listItems = document.getElementsByTagName("li");
+const listItems = document.getElementsByTagName("li");
 
 // console.log(listItems);
 
@@ -96,3 +96,8 @@ console.log(product1.getBoundingClientRect());
 mainContainer.style.color = "red";
 mainContainer.style.backgroundColor = "#333";
 mainContainer.style.paddingBottom = "15px";
+
+// 14 - alterando estilos de varios elementos
+for(const li of listItems) {
+  li.style.backgroundColor = "red";
+}
