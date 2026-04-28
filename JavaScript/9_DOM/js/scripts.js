@@ -51,3 +51,16 @@ const h2 = document.createElement("h2");
 h2.textContent = "Meu novo título!";
 
 header.replaceChild(h2, title);
+
+// 9 - createTextNode
+const MyText = document.createTextNode("Agora vamos colocar mais um título");
+
+console.log(MyText);
+
+const h3 = document.createElement("h3");
+
+h3.appendChild(MyText);
+
+console.log(h3);
+
+mainContainer.appendChild(h3);
