@@ -27,7 +27,7 @@ console.log(products);
 
 // console.log(productsQuery);
 
-// const mainContainer = document.querySelector("#main-container");
+const mainContainer = document.querySelector("#main-container");
 
 // console.log(mainContainer);
 
@@ -91,3 +91,8 @@ console.log(products);
 const product1 = products[0];
 
 console.log(product1.getBoundingClientRect());
+
+// 13 - CSS com JS
+mainContainer.style.color = "red";
+mainContainer.style.backgroundColor = "#333";
+mainContainer.style.paddingBottom = "15px";
