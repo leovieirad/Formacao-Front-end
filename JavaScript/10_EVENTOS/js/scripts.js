@@ -106,6 +106,28 @@ window.addEventListener("load", () => {
 });
 
 window.addEventListener("beforeunload", (e) => {
-  e.preventDefault();
-  e.returnValue = "";
+  // e.preventDefault();
+  // e.returnValue = "";
 });
+
+// 12 - debounce
+const debounce = (f, delay) => {
+  let timeout;
+
+  return (...arguments) => {
+    if (timeout) {
+      clearTimeout(timeout);
+    }
+
+    timeout = setTimeout(() => {
+      f.apply(this, arguments);
+    }, delay);
+  };
+};
+
+window.addEventListener(
+  "mousemove",
+  debounce(() => {
+    console.log("Executando a cada 300ms");
+  }, 300),
+);
