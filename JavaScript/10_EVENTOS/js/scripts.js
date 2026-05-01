@@ -45,10 +45,19 @@ btnInsideContainer.addEventListener("click", (e) => {
 });
 
 // 5 - removendo evento padrão
-const a = document.querrySelector("a");
+const a = document.querySelector("a");
 
 a.addEventListener("click", (e) => {
   e.preventDefault();
 
   console.log("Não alterou a página");
+});
+
+// 6 - eventos de tacla
+document.addEventListener("keyup", (e) => {
+  console.log(`Soltou a tecla ${e.key}`);
+});
+
+document.addEventListener("keydown", (e) => {
+  console.log(`Pressionou a tecla ${e.key}`);
 });
