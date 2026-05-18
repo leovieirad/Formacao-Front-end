@@ -64,6 +64,11 @@ function validDigits(text) {
   return text.replace(/[^0-9,]/g, "");
 }
 
+function calcImc(height, weight) {
+  const imc = (weight / (height * height)).toFixed(1);
+  return imc;
+}
+
 // Inicialização
 createTable(data);
 
@@ -74,6 +79,28 @@ createTable(data);
 
     e.target.value = updatedValue;
   });
+});
+
+calcBtn.addEventListener("click", (e) => {
+  e.preventDefault();
+
+  const weight = +weightInput.value.replace(",", ".");
+  const height = +heightInput.value.replace(",", ".");
+
+  console.log(weight, height);
+
+  if (!weight || !height) return;
+
+  const imc = calcImc(height, weight);
+  let info;
+
+  data.forEach((item) => {
+    if (imc >= item.min && imc <= item.max) {
+      info = item.info;
+    }
+  });
+
+  if (!info) return;
 });
 
 clearBtn.addEventListener("click", (e) => {
