@@ -6,7 +6,7 @@ const getData = async () => {
   try {
     const response = await axios.get(
       "https://jsonplaceholder.typicode.com/users",
-      //   4 - definindo headers
+      //   4 - definindo os headers
       //   Ver request headers
       {
         headers: {
