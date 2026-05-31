@@ -35,19 +35,18 @@ const saveTodo = (text, done = 0, save = 1) => {
   deleteBtn.innerHTML = '<i class="fa-solid fa-xmark"></i>';
   todo.appendChild(deleteBtn);
 
-  // Utilizando dados do localStorage
+  // Utilizando dados da localStorage
   if (done) {
     todo.classList.add("done");
   }
 
   if (save) {
-    saveTodoLocalStorage({ text, done });
+    saveTodoLocalStorage({ text, done: 0 });
   }
 
   todoList.appendChild(todo);
 
   todoInput.value = "";
-  todoInput.focus();
 };
 
 const toggleForms = () => {
@@ -64,6 +63,9 @@ const updateTodo = (text) => {
 
     if (todoTitle.innerText === oldInputValue) {
       todoTitle.innerText = text;
+
+      // Utilizando dados da localStorage
+      updateTodoLocalStorage(oldInputValue, text);
     }
   });
 };
@@ -74,11 +76,11 @@ const getSearchedTodos = (search) => {
   todos.forEach((todo) => {
     const todoTitle = todo.querySelector("h3").innerText.toLowerCase();
 
-    const normalizedSearch = search.toLowerCase();
-
     todo.style.display = "flex";
 
-    if (!todoTitle.includes(normalizedSearch)) {
+    console.log(todoTitle);
+
+    if (!todoTitle.includes(search)) {
       todo.style.display = "none";
     }
   });
@@ -97,7 +99,7 @@ const filterTodos = (filterValue) => {
       todos.forEach((todo) =>
         todo.classList.contains("done")
           ? (todo.style.display = "flex")
-          : (todo.style.display = "none"),
+          : (todo.style.display = "none")
       );
 
       break;
@@ -106,7 +108,7 @@ const filterTodos = (filterValue) => {
       todos.forEach((todo) =>
         !todo.classList.contains("done")
           ? (todo.style.display = "flex")
-          : (todo.style.display = "none"),
+          : (todo.style.display = "none")
       );
 
       break;
@@ -133,16 +135,19 @@ document.addEventListener("click", (e) => {
   let todoTitle;
 
   if (parentEl && parentEl.querySelector("h3")) {
-    todoTitle = parentEl.querySelector("h3").innerText;
+    todoTitle = parentEl.querySelector("h3").innerText || "";
   }
 
   if (targetEl.classList.contains("finish-todo")) {
     parentEl.classList.toggle("done");
+
+    updateTodoStatusLocalStorage(todoTitle);
   }
 
   if (targetEl.classList.contains("remove-todo")) {
     parentEl.remove();
 
+    // Utilizando dados da localStorage
     removeTodoLocalStorage(todoTitle);
   }
 
@@ -156,7 +161,6 @@ document.addEventListener("click", (e) => {
 
 cancelEditBtn.addEventListener("click", (e) => {
   e.preventDefault();
-
   toggleForms();
 });
 
@@ -222,3 +226,25 @@ const removeTodoLocalStorage = (todoText) => {
 
   localStorage.setItem("todos", JSON.stringify(filteredTodos));
 };
+
+const updateTodoStatusLocalStorage = (todoText) => {
+  const todos = getTodosLocalStorage();
+
+  todos.map((todo) =>
+    todo.text === todoText ? (todo.done = !todo.done) : null
+  );
+
+  localStorage.setItem("todos", JSON.stringify(todos));
+};
+
+const updateTodoLocalStorage = (todoOldText, todoNewText) => {
+  const todos = getTodosLocalStorage();
+
+  todos.map((todo) =>
+    todo.text === todoOldText ? (todo.text = todoNewText) : null
+  );
+
+  localStorage.setItem("todos", JSON.stringify(todos));
+};
+
+loadTodos();
