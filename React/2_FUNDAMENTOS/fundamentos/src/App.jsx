@@ -9,6 +9,9 @@ import TemplateExpression from "./components/TemplateExpression";
 // 5 - hierarquia de componentes
 import MyComponent from "./components/MyComponent";
 
+// 6 - Eventos
+import Events from "./components/Events";
+
 function App() {
   // 3 - Comentários
   return (
@@ -18,6 +21,7 @@ function App() {
       <FirstComponent />
       <TemplateExpression />
       <MyComponent />
+      <Events />
     </div>
   );
 }
