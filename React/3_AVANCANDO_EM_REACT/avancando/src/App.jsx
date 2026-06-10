@@ -6,11 +6,14 @@ import night from "./assets/city.jpg";
 // 3 - useState
 import Data from "./components/Data";
 
-// 4 - renderização de lista 
+// 4 - renderização de lista
 import ListRender from "./components/ListRender";
 
 // 7 - renderização condicional
 import ConditionalRender from "./components/ConditionalRender";
+
+// 8 - props
+import ShowUserName from "./components/ShowUserName";
 
 function App() {
   return (
@@ -26,6 +29,8 @@ function App() {
       <ListRender />
       {/* 7 - render condicional */}
       <ConditionalRender />
+      {/* 8 - props */}
+      <ShowUserName name="João" />
     </div>
   );
 }
