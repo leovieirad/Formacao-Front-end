@@ -34,7 +34,18 @@ import Container from "./components/Container";
 // 14 - função em prop
 import ExecuteFunction from "./components/ExecuteFunction";
 
+// 15 - state lift
+import { useState } from "react";
+import Message from "./components/Message";
+import changeMessage from "./components/changeMessage";
+
 function App() {
+  // 15 - state lift
+  const [message, setMessage] = useState("");
+  
+  const handleMessage = (msg) => {
+    setMessage(msg);
+  }
 
   // 14 - função em prop
   function showMessage() {
@@ -81,6 +92,9 @@ function App() {
       </Container>
       {/* 14 - função em prop */}
       <ExecuteFunction myFunction={showMessage} />
+      {/* 15 - state lift */}
+      <Message msg={message} />
+      <ChangeMessage handleMessage={handleMessage} />
     </div>
   );
 }
