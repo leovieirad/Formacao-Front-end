@@ -25,6 +25,9 @@ const cars = [
   {id: 3, brand: "Lamborghini", color: "Prata", km:45000},
 ]
 
+// 12 - fragments
+import Fragment from "./components/Fragment";
+
 function App() {
   return (
     <div className="App" style={{ paddingBottom: "500px" }}>
@@ -55,6 +58,8 @@ function App() {
           color={car.color}
         />
       ))}
+      {/* 12 - fragments */}
+      <Fragment />
     </div>
   );
 }
