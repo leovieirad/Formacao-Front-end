@@ -36,6 +36,9 @@ function App() {
       <ShowUserName name="João" />
       {/* 9 - desestruturando props */}
       <CarDetails brand="Toyota" km={50000} color="Prata" />
+      {/* 10 - reaproveitamento de componentes */}
+      <CarDetails brand="Fiat" km={21123} color="Amarelo" />
+      <CarDetails km={1000} brand="Volvo" color="Preto" />
     </div>
   );
 }
