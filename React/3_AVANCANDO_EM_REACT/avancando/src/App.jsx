@@ -31,7 +31,16 @@ import Fragment from "./components/Fragment";
 // 13 - children
 import Container from "./components/Container";
 
+// 14 - função em prop
+import ExecuteFunction from "./components/ExecuteFunction";
+
 function App() {
+
+  // 14 - função em prop
+  function showMessage() {
+    console.log("Evento do componente pai")
+  }
+
   return (
     <div className="App" style={{ paddingBottom: "500px" }}>
       <h1>Avançando em React</h1>
@@ -70,6 +79,8 @@ function App() {
           <p>Meu container</p>
         </div>
       </Container>
+      {/* 14 - função em prop */}
+      <ExecuteFunction myFunction={showMessage} />
     </div>
   );
 }
