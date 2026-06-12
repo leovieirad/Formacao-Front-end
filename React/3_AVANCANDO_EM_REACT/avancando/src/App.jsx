@@ -28,6 +28,9 @@ const cars = [
 // 12 - fragments
 import Fragment from "./components/Fragment";
 
+// 13 - children
+import Container from "./components/Container";
+
 function App() {
   return (
     <div className="App" style={{ paddingBottom: "500px" }}>
@@ -60,6 +63,13 @@ function App() {
       ))}
       {/* 12 - fragments */}
       <Fragment />
+      {/* 13 - children */}
+      <Container>
+        <div>
+          <h2>Teste</h2>
+          <p>Meu container</p>
+        </div>
+      </Container>
     </div>
   );
 }
