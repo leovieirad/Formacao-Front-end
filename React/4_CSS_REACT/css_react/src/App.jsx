@@ -7,6 +7,9 @@ function App() {
   // 4 - css inline dinamico
   const n = 15;
 
+  // 5 - classes dinamicas
+  const redTitle = true;
+
   return (
     <div className="App">
       {/* 1 - css global */}
@@ -30,6 +33,10 @@ function App() {
       </h2>
       <h2 style={n > 20 ? { color: "purple" } : { color: "magenta" }}>
         CSS dinâmico 2
+      </h2>
+      {/* 5 - classes dinamicas */}
+      <h2 className={redTitle ? "red-title" : "title"}>
+        Este título vai ter uma classe
       </h2>
     </div>
   );
