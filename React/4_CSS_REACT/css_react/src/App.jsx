@@ -13,7 +13,7 @@ function App() {
   return (
     <div className="App">
       {/* 1 - css global */}
-      <h1>CSS no React</h1>
+      <h1 className="title">CSS no React</h1>
       {/* 2 - css de componente */}
       <MyComponent />
       <p>Pegou o CSS do componente</p>
@@ -38,6 +38,8 @@ function App() {
       <h2 className={redTitle ? "red-title" : "title"}>
         Este título vai ter uma classe
       </h2>
+      {/* 6 - css modules */}
+      <Title />
     </div>
   );
 }
