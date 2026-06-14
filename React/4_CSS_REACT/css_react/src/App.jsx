@@ -4,6 +4,9 @@ import "./App.css";
 import MyComponent from "./components/MyComponent";
 
 function App() {
+  // 4 - css inline dinamico
+  const n = 15;
+
   return (
     <div className="App">
       {/* 1 - css global */}
@@ -21,6 +24,13 @@ function App() {
       >
         Este elemento tem estilos inline
       </p>
+      {/* 4 - inline style dinamico */}
+      <h2 style={n > 10 ? { color: "purple" } : { color: "magenta" }}>
+        CSS dinâmico
+      </h2>
+      <h2 style={n > 20 ? { color: "purple" } : { color: "magenta" }}>
+        CSS dinâmico 2
+      </h2>
     </div>
   );
 }
