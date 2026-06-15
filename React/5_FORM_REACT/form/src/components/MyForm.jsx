@@ -11,7 +11,7 @@ const MyForm = () => {
         setName(e.target.value)
     }
 
-    console.log(name)
+    console.log(name, email)
   return (
     <div>
         {/* 1 - criação de form */}
@@ -23,7 +23,9 @@ const MyForm = () => {
             {/* 2 - label envolvendo input */}
             <label htmlFor="email">
                 <span>Email:</span>
-                <input type="text" name="email" placeholder='Digite o seu email'/>
+                <input type="text" name="email" placeholder='Digite o seu email'
+                // 4 - simplificando manipulção
+                onChange={(e) => setEmail(e.target.value)} />
             </label>
             <input type="submit" value="Enviar" />
         </form>
