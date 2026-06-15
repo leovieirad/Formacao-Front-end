@@ -11,11 +11,21 @@ const MyForm = () => {
         setName(e.target.value)
     }
 
-    console.log(name, email)
+    // 5 - envio de formulário
+    const handleSubmit = (e) => {
+        e.preventDefault()
+
+        console.log(name, email)
+
+        // validação de dados
+        // envio para backend
+    }
+
   return (
     <div>
         {/* 1 - criação de form */}
-        <form>
+        {/* 5 - envio de formulário */}
+        <form onSubmit={handleSubmit}>
             <div>
                 <label htmlFor="name">Nome:</label>
                 <input type="text" name="name" placeholder='Digite o seu nome' onChange={handleName} />
