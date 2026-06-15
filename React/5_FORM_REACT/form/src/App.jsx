@@ -6,7 +6,7 @@ function App() {
   return (
     <div className="app">
       <h1>Form em React</h1>
-      <MyForm />
+      <MyForm userName="Leonardo" userEmail="matheus@example.com"/>
     </div>
   )
 }
