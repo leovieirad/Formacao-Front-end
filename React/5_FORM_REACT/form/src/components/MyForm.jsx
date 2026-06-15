@@ -19,6 +19,10 @@ const MyForm = ({userName, userEmail}) => {
 
         // validação de dados
         // envio para backend
+
+        // 7 - limpar o formulário
+        setName("")
+        setEmail("")
     }
 
   return (
