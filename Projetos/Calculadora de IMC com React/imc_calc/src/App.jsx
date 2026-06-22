@@ -30,13 +30,21 @@ function App() {
     if(!info) return;
   };
 
+  const resetCalc = () => {
+    w.preventDefault();
+
+    setImc("");
+    setInfo("");
+    setInfoClass("");
+  };
+
   const [imcData, setImc] = useState("");
   const [info, setInfo] = useState("");
   const [infoClass, setInfoClass] = useState("");
 
   return (
     <div className="container">
-      {!imc ? <ImcCalc calcImc={calcImc} /> : <ImcTable data={data} imc={imc} info={info} infoClass={infoClass} />}
+      {!imc ? <ImcCalc calcImc={calcImc} /> : <ImcTable data={data} imc={imc} info={info} infoClass={infoClass} resetCalc={resetCalc} />}
     </div>
   );
 }
