@@ -19,6 +19,15 @@ function App() {
     const imcRecult = (weightFloat / (heightFloat * heightFloat)).toFixed(1);
 
     setImc(imcRecult);
+
+    data.forEach((item) => {
+      if(imcResult >= item.min && imcResult <= item.max){
+        setInfo(item.info);
+        setInfoClass(item.infoClass); 
+      }
+    });
+
+    if(!info) return;
   };
 
   const [imcData, setImc] = useState("");
@@ -27,7 +36,7 @@ function App() {
 
   return (
     <div className="container">
-      {!imc ? <ImcCalc calcImc={calcImc} /> : <ImcTable data={data} />}
+      {!imc ? <ImcCalc calcImc={calcImc} /> : <ImcTable data={data} imc={imc} info={info} infoClass={infoClass} />}
     </div>
   );
 }
