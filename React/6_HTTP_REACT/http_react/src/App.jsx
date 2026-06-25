@@ -1,5 +1,7 @@
 import { useState, useEffect } from "react";
 
+import { useFetch } from "./hooks/useFetch";
+
 const url = "http://localhost:3000/products";
 
 import "./App.css";
@@ -8,16 +10,19 @@ function App() {
   // 1 - resgatando dados
   const [products, setProducts] = useState([]);
 
-  useEffect(() => {
-    async function getData() {
-      const res = await fetch(url);
+  // 4 - custom hook
+  const { data: items } = useFetch(url);
 
-      const data = await res.json();
+  // useEffect(() => {
+  //   async function getData() {
+  //     const res = await fetch(url);
 
-      setProducts(data);
-    }
-    getData();
-  }, []);
+  //     const data = await res.json();
+
+  //     setProducts(data);
+  //   }
+  //   getData();
+  // }, []);
 
   // 2 - envio de dados
   const [name, setName] = useState("");
@@ -41,21 +46,21 @@ function App() {
 
     // 3 - carregamento dinamico
     const addedProduct = await res.json();
-    
+
     setProducts((prevProducts) => [...prevProducts, addedProduct]);
   };
-
 
   return (
     <div className="App">
       <h1>HTTP em React</h1>
       {/* 1 - resgate de dados */}
       <ul>
-        {products.map((product) => (
-          <li key={product.id}>
-            {product.name} - R$ {product.price}
-          </li>
-        ))}
+        {items &&
+          items.map((product) => (
+            <li key={product.id}>
+              {product.name} - R$ {product.price}
+            </li>
+          ))}
       </ul>
       {/* 2 - enviando dados */}
       <div className="add-product">
