@@ -11,7 +11,7 @@ function App() {
   const [products, setProducts] = useState([]);
 
   // 4 - custom hook
-  const { data: items } = useFetch(url);
+  const { data: items, httpConfig } = useFetch(url);
 
   // useEffect(() => {
   //   async function getData() {
@@ -30,24 +30,27 @@ function App() {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    
+        const product = {
+          name,
+          price,
+        };
 
-    const product = {
-      name,
-      price,
-    };
+    // 5 - refatorando post
+    httpConfig(product, "POST");
 
-    const res = await fetch(url, {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify(product),
-    });
+    // const res = await fetch(url, {
+    //   method: "POST",
+    //   headers: {
+    //     "Content-Type": "application/json",
+    //   },
+    //   body: JSON.stringify(product),
+    // });
 
-    // 3 - carregamento dinamico
-    const addedProduct = await res.json();
+    // // 3 - carregamento dinamico
+    // const addedProduct = await res.json();
 
-    setProducts((prevProducts) => [...prevProducts, addedProduct]);
+    // setProducts((prevProducts) => [...prevProducts, addedProduct]);
   };
 
   return (
