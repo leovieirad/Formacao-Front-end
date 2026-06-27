@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 
 import { useFetch } from "./hooks/useFetch";
 
-const url = "http://localhost:3000/products";
+const url = "";
 
 import "./App.css";
 
@@ -11,7 +11,7 @@ function App() {
   const [products, setProducts] = useState([]);
 
   // 4 - custom hook
-  const { data: items, httpConfig, loading } = useFetch(url);
+  const { data: items, httpConfig, loading, error } = useFetch(url);
 
   // useEffect(() => {
   //   async function getData() {
@@ -58,6 +58,8 @@ function App() {
       <h1>HTTP em React</h1>
       {/* 6 - loading */}
       {loading && <p>Carregando...</p>}
+      {/* 7 - tratamento erro */}
+      {error && <p>{error}</p>}
       {/* 1 - resgate de dados */}
       <ul>
         {items &&
