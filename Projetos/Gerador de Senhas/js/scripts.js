@@ -76,6 +76,7 @@ openCloseGeneratorButton.addEventListener("click", () => {
   generatePasswordContainer.classList.toggle("hide");
 });
 
+// Copiar senha para área de transferência
 copyPasswordButton.addEventListener("click", (e) => {
   e.preventDefault();
 
