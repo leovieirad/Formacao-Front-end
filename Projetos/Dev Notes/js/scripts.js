@@ -14,6 +14,10 @@ function showNotes(){
   });
 }
 
+function cleanNotes(){
+  notesContainer.replaceChildren([]);
+}
+
 
 function addNote() {
   const note = getNotes();
@@ -80,13 +84,17 @@ function toggleFixNote(id) {
   targetNote.fixed = !targetNote.fixed;
 
   saveNotes(notes);
+
+  showNotes();
 }
 
 // Local storage
 function getNotes() {
   const notes = JSON.parse(localStorage.getItem("notes") || "[]");
 
-  return notes;
+  const orderedNotes = notes.sort((a, b) => (a.fixed > b.fixed ? -1 : 1));
+
+  return orderedNotes;
 }
 
 function saveNotes(notes) {
