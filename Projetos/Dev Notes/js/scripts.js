@@ -6,46 +6,33 @@ const noteInput = document.querySelector("#note-content");
 const addNoteBtn = document.querySelector(".add-note");
 
 const searchInput = document.querySelector("#search-input");
-const exportBtn = document.querySelector(".export-notes");
+
+const exportBtn = document.querySelector("#export-notes");
 
 // Funções
-function showNotes(){
+function showNotes() {
+  cleanNotes();
+
   getNotes().forEach((note) => {
     const noteElement = createNote(note.id, note.content, note.fixed);
-
     notesContainer.appendChild(noteElement);
   });
 }
 
-function cleanNotes(){
+function getNotes() {
+  const notes = JSON.parse(localStorage.getItem("notes") || "[]");
+
+  const orderedNotes = notes.sort((a, b) => (a.fixed > b.fixed ? -1 : 1));
+
+  return orderedNotes;
+}
+
+function cleanNotes() {
   notesContainer.replaceChildren([]);
 }
 
-
-function addNote() {
-  const note = getNotes();
-
-  const notes = [];
-
-  const noteObject = {
-    id: generateId(),
-    content: noteInput.value,
-    fixed: false,
-  };
-
-  const noteElement = createNote(noteObject.id, noteObject.content);
-
-  notesContainer.appendChild(noteElement);
-
-  notes.push(noteObject);
-
-  saveNotes(notes);
-
-  noteInput.value = "";
-}
-
-function generateId() {
-  return Math.floor(Math.random() * 5000);
+function saveNotes(notes) {
+  localStorage.setItem("notes", JSON.stringify(notes));
 }
 
 function createNote(id, content, fixed) {
@@ -61,63 +48,82 @@ function createNote(id, content, fixed) {
 
   element.appendChild(textarea);
 
+  if (fixed) {
+    element.classList.add("fixed");
+  }
+
   const pinIcon = document.createElement("i");
 
-  pinIcon.classList.add(... ["bi", "bi-pin"]);
+  pinIcon.classList.add(...["bi", "bi-pin"]);
 
   element.appendChild(pinIcon);
 
   const deleteIcon = document.createElement("i");
 
-  deleteIcon.classList.add(... ["bi", "bi-x-lg"]);
+  deleteIcon.classList.add(...["bi", "bi-x-lg"]);
 
   element.appendChild(deleteIcon);
 
   const duplicateIcon = document.createElement("i");
 
-  duplicateIcon.classList.add(... ["bi", "bi-file-earmark-plus"]);
+  duplicateIcon.classList.add(...["bi", "bi-file-earmark-plus"]);
 
   element.appendChild(duplicateIcon);
 
-  if (fixed) {
-    element.classList.add("fixed");
-  }
-  
   // Eventos do elemento
-  element.querySelector("textarea").addEventListener("keyup", (e) => {
-
-    const noteContent = e.target.value
-
-    updateNote(id, noteContent)
-
-  })
-
-
-  element.querySelector(".bi-pin").addEventListener("click", () => {
-    toggleFixNote(id)
+  element.querySelector("textarea").addEventListener("keydown", () => {
+    const noteContent = element.querySelector("textarea").value;
+    updateNote(id, noteContent);
   });
 
   element.querySelector(".bi-x-lg").addEventListener("click", () => {
-    deleteNote(id, element)
-  })
-  
-  element.querySelector(".bi-file-earmark-plus").addEventListener("click", () => {
-    copyNote(id)
-  })
-  
+    deleteNote(id, element);
+  });
+
+  element.querySelector(".bi-pin").addEventListener("click", () => {
+    toggleFixNote(id);
+  });
+
+  element
+    .querySelector(".bi-file-earmark-plus")
+    .addEventListener("click", () => {
+      copyNote(id);
+    });
+
   return element;
 }
 
-function toggleFixNote(id) {
+function addNote() {
   const notes = getNotes();
 
-  const targetNote = notes.filter((note) => note.id === id)[0];
+  const noteInput = document.querySelector("#note-content");
 
-  targetNote.fixed = !targetNote.fixed;
+  const noteObject = {
+    id: generateId(),
+    content: noteInput.value,
+    fixed: false,
+  };
+
+  const noteElement = createNote(noteObject.id, noteObject.content);
+
+  notesContainer.appendChild(noteElement);
+
+  notes.push(noteObject);
 
   saveNotes(notes);
+}
 
-  showNotes();
+function generateId() {
+  return Math.floor(Math.random() * 5000);
+}
+
+function updateNote(id, newContent) {
+  const notes = getNotes();
+  const targetNote = notes.filter((note) => note.id === id)[0];
+
+  targetNote.content = newContent;
+
+  saveNotes(notes);
 }
 
 function deleteNote(id, element) {
@@ -128,55 +134,23 @@ function deleteNote(id, element) {
   notesContainer.removeChild(element);
 }
 
-function copyNote(id){
+function toggleFixNote(id) {
   const notes = getNotes();
-
   const targetNote = notes.filter((note) => note.id === id)[0];
 
-  const noteObject = {
-    id: generateId(),
-    content: targetNote.content,
-    fixed: false,
-  }
-
-  const noteElement = createNote(noteObject.id, noteObject.content, noteObject.fixed);
-
-  notesContainer.appendChild(noteElement);
-
-  notes.push(noteObject);
+  targetNote.fixed = !targetNote.fixed;
 
   saveNotes(notes);
+
+  showNotes();
 }
 
-function updateNote(id, newContent) {
-  const notes = getNotes();
+function searchNotes(search) {
+  const searchResults = getNotes().filter((note) =>
+    note.content.includes(search)
+  );
 
-  const targetNote = notes.filter((note) => note.id === id)[0];
-
-  targetNote.content = newContent;
-
-  saveNotes(notes);
-}
-
-// Local storage
-function getNotes() {
-  const notes = JSON.parse(localStorage.getItem("notes") || "[]");
-
-  const orderedNotes = notes.sort((a, b) => (a.fixed > b.fixed ? -1 : 1));
-
-  return orderedNotes;
-}
-
-function saveNotes(notes) {
-  localStorage.setItem("notes", JSON.stringify(notes));
-}
-
-function searchNotes(search){
-  const searchResults = getNotes().filter((note) => {
-    return note.content.includes(search);
-  });
-
-  if(search != ""){
+  if (search !== "") {
     cleanNotes();
 
     searchResults.forEach((note) => {
@@ -192,22 +166,42 @@ function searchNotes(search){
   showNotes();
 }
 
-function exportData(){
+function copyNote(id) {
   const notes = getNotes();
+  const targetNote = notes.filter((note) => note.id === id)[0];
 
-  // separa o dado por , quebra linha \n
-  const csvSring = [
+  const noteObject = {
+    id: generateId(),
+    content: targetNote.content,
+    fixed: false,
+  };
+
+  const noteElement = createNote(noteObject.id, noteObject.content, false);
+
+  notesContainer.appendChild(noteElement);
+
+  notes.push(noteObject);
+
+  saveNotes(notes);
+}
+
+function exportData() {
+  const notes = JSON.parse(localStorage.getItem("notes") || "[]");
+
+  const csvString = [
     ["ID", "Conteúdo", "Fixado?"],
-    ...notes.map((note) => [note.id, note.content, note.fixed])
-  ].map((e) => e.join(",")).join("\n");
+    ...notes.map((note) => [note.id, note.content, note.fixed]),
+  ]
+    .map((e) => e.join(","))
+    .join("\n");
 
   const element = document.createElement("a");
 
-  element.href = "data:text/csv;charset=utf-8," + encodeURIComponent(csvSring);
+  element.href = "data:text/csv;charset=utf-8," + encodeURI(csvString);
 
   element.target = "_blank";
 
-  element.download = "notes.csv";
+  element.download = "export.csv";
 
   element.click();
 }
@@ -218,8 +212,8 @@ addNoteBtn.addEventListener("click", () => addNote());
 searchInput.addEventListener("keyup", (e) => {
   const search = e.target.value;
 
-  searchNotes(search)
-})
+  searchNotes(search);
+});
 
 noteInput.addEventListener("keydown", (e) => {
   if (e.key === "Enter") {
@@ -228,11 +222,8 @@ noteInput.addEventListener("keydown", (e) => {
 });
 
 exportBtn.addEventListener("click", () => {
+  exportData();
+});
 
-  exportData = getNotes().map((note) => {
-
-})
-
-})
-// Inicialização
+// Init
 showNotes();
