@@ -24,16 +24,26 @@ class BoxShadowGenerator {
         this.applyRule();
         this.showRule();
     }
-
+    
     applyRule(){
         this.previewBox.style.boxShadow = `${this.horizontalRef.value}px ${this.verticalRef.value}px ${this.blurRef.value}px ${this.spreadRef.value}px #000000`;
         this.currentRule = this.previewBox.style.boxShadow;
     }
-
+    
     showRule() {
         this.rule.innerText = this.currentRule;
         this.webkitRule.innerText = this.currentRule;
         this.mozRule.innerText = this.currentRule;
+    }
+
+    updateValue(type, value){
+        switch(type){
+            case 'horizontal':
+                this.horizontalRef.value = value;
+        }
+        
+        this.applyRule();
+        this.showRule();
     }
 }
 
@@ -59,3 +69,8 @@ const boxShadow = new BoxShadowGenerator(horizontal, horizontalRef, vertical, ve
 boxShadow.initialize();
 
 // Eventos
+horizontal.addEventListener("input", (e) => {
+    const value = e.target.value
+
+    boxShadow.updateValue("horizontal", value);
+})
