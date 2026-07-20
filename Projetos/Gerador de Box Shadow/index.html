@@ -1,7 +1,8 @@
-<!doctype html>
-<html lang="pt-BR">
+<!DOCTYPE html>
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Gerador de Box Shadow</title>
     <link rel="stylesheet" href="css/styles.css" />
@@ -10,7 +11,7 @@
   <body>
     <div id="box-shadow-generator">
       <div id="controls-container">
-        <h2>Confiurações da Box Shadow:</h2>
+        <h2>Configurações da Box Shadow:</h2>
         <div class="form-control">
           <div class="range-input">
             <label for="horizontal">Deslocamento horizontal:</label>
@@ -81,19 +82,13 @@
         </div>
         <div class="form-control">
           <div class="range-input">
-            <label for="horizontal">Cor da sombra:</label>
-            <input
-              type="color"
-              id="color"
-              name="color"
-              value="#000000"
-            />
+            <label for="color">Cor da sombra:</label>
+            <input type="color" id="color" name="color" value="#000000" />
           </div>
           <div class="reference-input">
             <input type="text" id="color-value" name="color-value" />
           </div>
         </div>
-      </div>
         <div class="form-control">
           <div class="range-input">
             <label for="opacity">Opacidade:</label>
@@ -103,8 +98,8 @@
               name="opacity"
               min="0"
               max="1"
-              step="0.01"
               value="1"
+              step="0.01"
             />
           </div>
           <div class="reference-input">
@@ -118,24 +113,17 @@
           </div>
         </div>
       </div>
-            />
-          </div>
-          <div class="reference-input">
-            <input type="text" id="color-value" name="color-value" />
-          </div>
-        </div>
-      </div>
       <div id="preview">
         <h2>Preview do efeito gerado:</h2>
         <div id="box"></div>
       </div>
     </div>
     <div id="generated-rule">
-      <h2>Copie e cole no seu arquivo CSS:</h2>
-      <div class="rules-area">
-        <p id="rule">box-shadow: <span></span>;</p>
-        <p id="webkit-rule">-webkit-box-shadow: <span></span>;</p>
-        <p id="moz-rule">-moz-box-shadow: <span></span>;</p>
+      <h2>Copie e cole no seu arquivo de CSS:</h2>
+      <div id="rules-area">
+        <p id="rule">box-shadow: <span></span></p>
+        <p id="webkit-rule">-webkit-box-shadow: <span></span></p>
+        <p id="moz-rule">-moz-box-shadow: <span></span></p>
       </div>
       <p id="copy-instructions">Clique no quadro acima para copiar as regras</p>
     </div>
