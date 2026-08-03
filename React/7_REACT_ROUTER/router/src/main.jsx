@@ -14,6 +14,9 @@ import { createBrowserRouter, RouterProvider, Route } from "react-router-dom";
 // 3 - componente base
 import Home from "./routes/Home.jsx";
 
+// 7 - rota dinamica
+import Product from "./routes/Product.jsx"
+
 const router = createBrowserRouter([
   {
     path: "/",
@@ -29,6 +32,11 @@ const router = createBrowserRouter([
         path: "contact",
         element: <Contact />,
       },
+      // 7 - rota dinamica
+      {
+        path: "products/:id",
+        element: <Product />,
+      }
     ],
   },
   // {
