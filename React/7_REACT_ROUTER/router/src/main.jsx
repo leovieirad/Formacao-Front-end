@@ -9,7 +9,7 @@ import Contact from "./routes/Contact.jsx";
 import ErrorPage from "./routes/ErrorPage.jsx";
 
 // 1 - configurando router
-import { createBrowserRouter, RouterProvider, Route } from "react-router-dom";
+import { createBrowserRouter, RouterProvider, Navigate } from "react-router-dom";
 
 // 3 - componente base
 import Home from "./routes/Home.jsx";
@@ -53,6 +53,11 @@ const router = createBrowserRouter([
       {
         path: "search",
         element: <Search />,
+      },
+      // 10 - redirect
+      {
+        path: "teste",
+        element: <Navigate to="/" />,
       }
     ],
   },
