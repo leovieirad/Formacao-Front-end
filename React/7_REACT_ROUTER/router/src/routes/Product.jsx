@@ -17,6 +17,9 @@ const Product = () => {
         <div>
             <h1>{product?.name}</h1>
             <p>R${product?.price}</p>
+            {/* 8 - nested route */}
+            <Link to={`/products/${id}/info`}>Mais informações</Link>
+        
         </div>
     </div>
   )
