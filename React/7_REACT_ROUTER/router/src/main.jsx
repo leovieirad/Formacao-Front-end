@@ -39,7 +39,7 @@ const router = createBrowserRouter([
       {
         path: "products/:id",
         element: <Product />,
-      }
+      },
       // 8 nested route
       {
         path: "products/:id/info",
