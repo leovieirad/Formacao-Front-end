@@ -4,6 +4,7 @@ import { QuizContext } from "./context/quiz";
 
 import Question from "./components/Question";
 import Welcome from "./components/Welcome";
+import GameOver from "./components/GameOver";
 
 import "./App.css";
 
@@ -20,6 +21,7 @@ function App() {
 
       {quizState.gameStage === "Start" && <Welcome />}
       {quizState.gameStage === "Playing" && <Question />}
+      {quizState.gameStage === "End" && <GameOver />}
     </div>
   );
 }
