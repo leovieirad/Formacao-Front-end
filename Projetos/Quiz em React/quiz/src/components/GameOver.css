@@ -1,7 +1,7 @@
 #gameover {
   background-color: #8435de;
   border-radius: 1rem;
-  diplay: flex;
+  display: flex;
   flex-direction: column;
 }
 
