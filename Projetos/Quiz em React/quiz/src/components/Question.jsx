@@ -1,6 +1,8 @@
 import { useContext, useState } from "react";
 import { QuizContext } from "../context/quiz";
 
+import Option from "./Option";
+
 import "./Question.css";
 
 const Question = () => {
@@ -15,11 +17,13 @@ const Question = () => {
       </p>
       <h2>{currentQuestion.question}</h2>
       <div id="options-container">
-        <p>Opções</p>
+        {currentQuestion.options.map((option) => (
+          <Option key={option} option={option} />
+        ))}
       </div>
-      <buttonv onClick={() => dispatch({ type: "CHANGE_QUESTION" })}>
-        Continuar
-      </button>
+        <button onClick={() => dispatch({ type: "CHANGE_QUESTION" })}>
+          Continuar
+        </button>
     </div>
   );
 };
