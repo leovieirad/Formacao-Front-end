@@ -1,16 +1,16 @@
-import { useContext } from "react"
-import { QuizContext } from "../context/quiz"
+import { useContext } from "react";
+import { QuizContext } from "../context/quiz";
 
-import "./Option.css"
+import "./Option.css";
 
-const Option = ({Option}) => {
-    const [quizState, dispatch] = useContext(QuizContext)
+const Option = ({ option, selectOption, answer }) => {
+  const [quizState, dispatch] = useContext(QuizContext);
 
   return (
-    <div className="option">
-        <p>{Option}</p>
+    <div className="option" onClick={() => selectOption()}>
+      <p>{Option}</p>
     </div>
-  )
-}
+  );
+};
 
-export default Option
+export default Option;
