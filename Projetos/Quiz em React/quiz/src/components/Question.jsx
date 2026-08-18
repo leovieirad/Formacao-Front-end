@@ -1,9 +1,9 @@
-import { useContext, useState } from "react";
-import { QuizContext } from "../context/quiz";
+import { useContext, useState } from 'react';
+import { QuizContext } from '../context/quiz';
 
-import Option from "./Option";
+import Option from './Option';
 
-import "./Question.css";
+import './Question.css';
 
 const Question = () => {
   const [quizState, dispatch] = useContext(QuizContext);
@@ -11,16 +11,17 @@ const Question = () => {
 
   const selectOption = (option) => {
     dispatch({
-      type: "CHECK_ANSWER",
+      type: 'CHECK_ANSWER',
       payload: { answer: currentQuestion.answer, option },
     });
   };
 
+  console.log(quizState);
+
   return (
     <div>
       <p>
-        Pergunta de {quizState.currentQuestion + 1} de{" "}
-        {quizState.questions.length}
+        Pergunta de {quizState.currentQuestion + 1} de {quizState.questions.length}
       </p>
       <h2>{currentQuestion.question}</h2>
       <div id="options-container">
@@ -34,9 +35,7 @@ const Question = () => {
         ))}
       </div>
       {quizState.answerSelected && (
-        <button onClick={() => dispatch({ type: "CHANGE_QUESTION" })}>
-          Continuar
-        </button>
+        <button onClick={() => dispatch({ type: 'CHANGE_QUESTION' })}>Continuar</button>
       )}
     </div>
   );
