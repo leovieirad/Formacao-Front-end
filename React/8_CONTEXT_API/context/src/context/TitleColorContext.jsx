@@ -14,7 +14,11 @@ export const titleColorReducer = (state, action) => {
 };
 
 export const TitleColorProvider = ({ children }) => {
-    const [ state, dispatch] = useReducer(titleColorReducer, { color: "purple" });
+  const [state, dispatch] = useReducer(titleColorReducer, { color: "purple" });
 
-  return <TitleColorContext.Provider value={{ ...state }}> {children}</TitleColorContext.Provider>;
+  return (
+    <TitleColorContext.Provider value={{ ...state, dispatch }}>
+      {children}
+    </TitleColorContext.Provider>
+  );
 };
