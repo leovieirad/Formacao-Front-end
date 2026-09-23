@@ -3,6 +3,7 @@ import {useReducer, useState} from "react";
 const HookUseReducer = () => {
 
     // 1 - começando com o useReducer
+    // eslint-disable-next-line
     const [number, dispatch] = useReducer((state, action) => {
         return Math.random(state);
     })
@@ -16,8 +17,9 @@ const HookUseReducer = () => {
     const taskReducer = (state, action) => {
         
         switch(action.type){
-            case "ADD":
+            case "ADD": {
                 const newTask = {
+                    // eslint-disable-next-line
                     id: Math.random(),
                     text: taskText,
                 };
@@ -25,6 +27,7 @@ const HookUseReducer = () => {
             setTaskText("")
 
             return [...state, newTask]
+            }
             
             case "DELETE":
                 return state.filter((task) => task.id !== action.id)

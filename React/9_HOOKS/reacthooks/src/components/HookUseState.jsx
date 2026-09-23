@@ -2,13 +2,13 @@ import {useState} from 'react'
 
 const HookUseState = () => {
     // 1 - useSate
-    let userName = 'Maria'
+    const [userName, setUserName] = useState('Maria')
     const [name, setName] = useState('John')
 
     const changeNames = () => {
-        userName = "João da Silva"
+        setUserName('João da Silva')
 
-        setName("Leonardo da Silva")
+        setName('Leonardo da Silva')
     }
 
     // 2 - useState e input
@@ -16,6 +16,7 @@ const HookUseState = () => {
 
     const handleSubmit = (e) => {
         e.preventDefault()
+        
 
         console.log(age)
     }

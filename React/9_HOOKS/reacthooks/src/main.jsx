@@ -10,7 +10,6 @@ import Contact from './routes/Contact.jsx'
 import {
   createBrowserRouter,
   RouterProvider,
-  Navigate,
 } from "react-router-dom";
 
 const router = createBrowserRouter([
