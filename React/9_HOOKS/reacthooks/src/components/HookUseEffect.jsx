@@ -13,6 +13,11 @@ const HookUseEffect = () => {
         setNumber(number + 1);
     }
 
+    // 2 - array de dependencias vazio
+    useEffect(() => {
+        console.log('Serei executado apenas uma vez');
+    }, []);
+
     return (
     <div>
         <h2>UseEffect</h2>
