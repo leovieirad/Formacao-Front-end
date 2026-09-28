@@ -19,6 +19,7 @@ const Home = () => {
       <hr />
       <HookUseRaf />
       <HookUseCallback />
+      <HookUseMemo />
     </div>
   );
 };
