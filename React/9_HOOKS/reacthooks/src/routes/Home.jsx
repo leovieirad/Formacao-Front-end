@@ -4,6 +4,7 @@ import HookUseEffect from "../components/HookUseEffect";
 
 import { useContext } from "react";
 import { SomeContext } from "../components/HookUseContext";
+import HookUseLayoutEffect from "../components/HookUseLayoutEffect";
 
 const Home = () => {
   const { contextValue } = useContext(SomeContext);
@@ -20,6 +21,7 @@ const Home = () => {
       <HookUseRaf />
       <HookUseCallback />
       <HookUseMemo />
+      <HookUseLayoutEffect />
     </div>
   );
 };
