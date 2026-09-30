@@ -8,6 +8,11 @@ const HookUseLayoutEffect = () => {
     setName("Mudou de novo!");
   }, []);
 
+  useEffect(() => {
+    console.log("2");
+    setName("Mudou de novo 3!");
+  }, []);
+
   useLayoutEffect(() => {
     console.log("1");
     setName("Outro nome");
