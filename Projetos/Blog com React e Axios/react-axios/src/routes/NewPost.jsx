@@ -1,7 +1,7 @@
 import { useState } from "react";
 import blogFetch from "../axios/config";
-import "./NewPost.css";
 import { useNavigate } from "react-router-dom";
+import "./NewPost.css";
 
 const NewPost = () => {
   const navigate = useNavigate();
