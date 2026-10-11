@@ -22,6 +22,7 @@ const Admin = () => {
     }
   };
 
+  //   Funcionalidade de deletar post
   const deletePost = async (id) => {
     await blogFetch.delete(`/posts/${id}`);
 
