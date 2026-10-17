@@ -1,4 +1,4 @@
-const { Service: ServiceModel } = require("../models/Service");
+const { Service: ServiceModel, Service } = require("../models/Service");
 
 const ServiceController = {
   create: async (req, res) => {
@@ -17,6 +17,15 @@ const ServiceController = {
       console.log(error);
     }
   },
+  getAll: async (req, res) => {
+    try {
+      const services = await ServiceModel.find();
+
+      res.json(services);
+    } catch (error) {
+      console.log(error)
+    }
+  }
 };
 
 module.exports = ServiceController;
