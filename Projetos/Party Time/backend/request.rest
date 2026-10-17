@@ -13,3 +13,6 @@ GET http://localhost:3000/api/services
 
 ###
 GET http://localhost:3000/api/services/6ad0d9adb5155ef081119723
+
+###
+DELETE http://localhost:3000/api/services/6ad36f4cb7ebe3bb8cf8cbdd
