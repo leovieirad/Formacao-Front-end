@@ -25,3 +25,32 @@ Content-Type: application/json
     "price": 2500,
     "image": "https://www.google.com/imgres?q=imagem&imgurl=https%3A%2F%2Fcdn.pixabay.com%2Fphoto%2F2012%2F02%2F24%2F16%2F59%2Fswan-16736_1280.jpg&imgrefurl=https%3A%2F%2Fpixabay.com%2Fpt%2Fimages%2Fsearch%2Fimagem%2520branca%2F&docid=Jjyk1-fe60iPfM&tbnid=JHqk_PS35VCQYM&vet=12ahUKEwjKn6GPk7yXAxXDpJUCHUCfGqMQnPAOegQIPxAA..i&w=1280&h=853&hcb=2&ved=2ahUKEwjKn6GPk7yXAxXDpJUCHUCfGqMQnPAOegQIPxAA"
 }
+
+
+###
+POST http://localhost:3000/api/parties
+Content-Type: application/json
+
+{
+    "title": "Festa de Teste",
+    "author": "Teste",
+    "description": "Descrição da festa de teste",
+    "budget": 9000,
+    "image": "https://www.google.com/imgres?q=imagem&imgurl=https%3A%2F%2Fcdn.pixabay.com%2Fphoto%2F2012%2F02%2F24%2F16%2F59%2Fswan-16736_1280.jpg&imgrefurl=https%3A%2F%2Fpixabay.com%2Fpt%2Fimages%2Fsearch%2Fimagem%2520branca%2F&docid=Jjyk1-fe60iPfM&tbnid=JHqk_PS35VCQYM&vet=12ahUKEwjKn6GPk7yXAxXDpJUCHUCfGqMQnPAOegQIPxAA..i&w=1280&h=853&hcb=2&ved=2ahUKEwjKn6GPk7yXAxXDpJUCHUCfGqMQnPAOegQIPxAA",
+    "services": [
+        {
+            "title": "Festa de Teste 1",
+            "author": "Teste",
+            "description": "Descrição da festa de teste",
+            "budget": 3000,
+            "image": "https://www.google.com/imgres?q=imagem&imgurl=https%3A%2F%2Fcdn.pixabay.com%2Fphoto%2F2012%2F02%2F24%2F16%2F59%2Fswan-16736_1280.jpg&imgrefurl=https%3A%2F%2Fpixabay.com%2Fpt%2Fimages%2Fsearch%2Fimagem%2520branca%2F&docid=Jjyk1-fe60iPfM&tbnid=JHqk_PS35VCQYM&vet=12ahUKEwjKn6GPk7yXAxXDpJUCHUCfGqMQnPAOegQIPxAA..i&w=1280&h=853&hcb=2&ved=2ahUKEwjKn6GPk7yXAxXDpJUCHUCfGqMQnPAOegQIPxAA"
+        },
+        {
+            "title": "Festa de Teste 2",
+            "author": "Teste",
+            "description": "Descrição da festa de teste",
+            "budget": 1600,
+            "image": "https://www.google.com/imgres?q=imagem&imgurl=https%3A%2F%2Fcdn.pixabay.com%2Fphoto%2F2012%2F02%2F24%2F16%2F59%2Fswan-16736_1280.jpg&imgrefurl=https%3A%2F%2Fpixabay.com%2Fpt%2Fimages%2Fsearch%2Fimagem%2520branca%2F&docid=Jjyk1-fe60iPfM&tbnid=JHqk_PS35VCQYM&vet=12ahUKEwjKn6GPk7yXAxXDpJUCHUCfGqMQnPAOegQIPxAA..i&w=1280&h=853&hcb=2&ved=2ahUKEwjKn6GPk7yXAxXDpJUCHUCfGqMQnPAOegQIPxAA"
+        }
+    ]
+}
