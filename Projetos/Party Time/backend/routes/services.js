@@ -18,4 +18,8 @@ router.route("/:id").delete((req, res) => {
   serviceController.delete(req, res);
 });
 
+router.route("/:id").put((req, res) => {
+  serviceController.update(req, res);
+});
+
 module.exports = router;

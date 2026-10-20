@@ -15,4 +15,13 @@ GET http://localhost:3000/api/services
 GET http://localhost:3000/api/services/6ad0d9adb5155ef081119723
 
 ###
-DELETE http://localhost:3000/api/services/6ad36f4cb7ebe3bb8cf8cbdd
+
+PUT http://localhost:3000/api/services/6ad0d9adb5155ef081119723
+Content-Type: application/json
+
+{
+    "name": "TESTE ATUALIZACAO",
+    "description": "Descrição do serviço de teste",
+    "price": 2500,
+    "image": "https://www.google.com/imgres?q=imagem&imgurl=https%3A%2F%2Fcdn.pixabay.com%2Fphoto%2F2012%2F02%2F24%2F16%2F59%2Fswan-16736_1280.jpg&imgrefurl=https%3A%2F%2Fpixabay.com%2Fpt%2Fimages%2Fsearch%2Fimagem%2520branca%2F&docid=Jjyk1-fe60iPfM&tbnid=JHqk_PS35VCQYM&vet=12ahUKEwjKn6GPk7yXAxXDpJUCHUCfGqMQnPAOegQIPxAA..i&w=1280&h=853&hcb=2&ved=2ahUKEwjKn6GPk7yXAxXDpJUCHUCfGqMQnPAOegQIPxAA"
+}
