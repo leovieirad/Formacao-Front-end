@@ -37,6 +37,15 @@ const PartyController = {
       console.log(error);
     }
   },
+  getAll: async (req, res) => {
+    try {
+      const parties = await PartyModel.find();
+      
+      res.json(parties);
+    } catch (error) {
+      console.log(error);
+    }
+  },
 };
 
 module.exports = PartyController;
