@@ -40,8 +40,23 @@ const PartyController = {
   getAll: async (req, res) => {
     try {
       const parties = await PartyModel.find();
-      
+
       res.json(parties);
+    } catch (error) {
+      console.log(error);
+    }
+  },
+  get: async (req, res) => {
+    try {
+      const id = req.params.id;
+
+      const party = await PartyModel.findById(id);
+
+      if (!party) {
+        res.status(404).json({ msg: "Festa não encontrada!" });
+      }
+
+      res.json(party);
     } catch (error) {
       console.log(error);
     }

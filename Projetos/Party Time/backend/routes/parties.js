@@ -6,4 +6,6 @@ router.route("/").post((req, res) => partyController.create(req, res));
 
 router.get("/parties", (req, res) => partyController.getAll(req, res));
 
+router.route("parties/:id").get((req, res) => partyController.get(req, res));
+
 module.exports = router;

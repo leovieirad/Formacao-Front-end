@@ -57,3 +57,6 @@ Content-Type: application/json
 
 ###
 GET http://localhost:3000/api/parties
+
+###
+GET http://localhost:3000/api/parties/6ad0d9adb5155ef081119723
