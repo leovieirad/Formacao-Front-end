@@ -10,4 +10,6 @@ router.route("/:id").get((req, res) => partyController.get(req, res));
 
 router.route("/:id").delete((req, res) => partyController.delete(req, res));
 
+router.route("/:id").put((req, res) => partyController.update(req, res));
+
 module.exports = router;
