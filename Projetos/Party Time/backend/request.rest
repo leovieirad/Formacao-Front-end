@@ -2,10 +2,109 @@ POST http://localhost:3000/api/services
 Content-Type: application/json
 
 {
-    "name": "Serviço de Teste 2",
-    "description": "Descrição do serviço de teste",
-    "price": 100,
-    "image": "https://www.google.com/imgres?q=imagem&imgurl=https%3A%2F%2Fcdn.pixabay.com%2Fphoto%2F2012%2F02%2F24%2F16%2F59%2Fswan-16736_1280.jpg&imgrefurl=https%3A%2F%2Fpixabay.com%2Fpt%2Fimages%2Fsearch%2Fimagem%2520branca%2F&docid=Jjyk1-fe60iPfM&tbnid=JHqk_PS35VCQYM&vet=12ahUKEwjKn6GPk7yXAxXDpJUCHUCfGqMQnPAOegQIPxAA..i&w=1280&h=853&hcb=2&ved=2ahUKEwjKn6GPk7yXAxXDpJUCHUCfGqMQnPAOegQIPxAA"
+    "name": "Open Bar",
+    "description": "Todas as bebidas servidas de forma gratuita para os seus convidados.",
+    "price": 2000,
+    "image": "https://images.unsplash.com/photo-1617752357354-e2fb98083392?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=967&q=80"
+}
+
+###
+POST http://localhost:3000/api/services
+Content-Type: application/json
+
+{
+    "name": "Segurança",
+    "description": "Esquema de segurança completo para a sua festa.",
+    "price": 2500,
+    "image": "https://images.unsplash.com/photo-1618371731836-2b9bff9ac72a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=871&q=80"
+}
+
+###
+POST http://localhost:3000/api/services
+Content-Type: application/json
+
+{
+    "name": "Brinquedos",
+    "description": "Deixe a sua festa mais divertida para as crianças.",
+    "price": 1200,
+    "image": "https://images.unsplash.com/photo-1617035665220-38c21a88575a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=876&q=80"
+}
+
+###
+POST http://localhost:3000/api/services
+Content-Type: application/json
+
+{
+    "name": "DJ",
+    "description": "Anime a sua festa com música eletrônica!",
+    "price": 1800,
+    "image": "https://images.unsplash.com/photo-1516873240891-4bf014598ab4?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=870&q=80"
+}
+
+###
+POST http://localhost:3000/api/services
+Content-Type: application/json
+
+{
+    "name": "Banda",
+    "description": "Contrate a nossa banda para escolher a trilha sonora.",
+    "price": 2750,
+    "image": "https://images.unsplash.com/photo-1521547418549-6a31aad7c177?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=870&q=80"
+}
+
+###
+POST http://localhost:3000/api/services
+Content-Type: application/json
+
+{
+    "name": "Buffet",
+    "description": "Buffet completo, com várias opções para você escolher.",
+    "price": 1850,
+    "image": "https://images.unsplash.com/photo-1555244162-803834f70033?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=870&q=80"
+}
+
+###
+POST http://localhost:3000/api/services
+Content-Type: application/json
+
+{
+    "name": "Garçons",
+    "description": "Garçons que servirão tanto aperitivos como bebidas aos convidades.",
+    "price": 2100,
+    "image": "https://images.unsplash.com/photo-1516788875874-c5912cae7b43?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=873&q=80"
+}
+
+###
+POST http://localhost:3000/api/services
+Content-Type: application/json
+
+{
+    "name": "Barman",
+    "description": "Equipe com barman para servir drinks criavios aos convidados.",
+    "price": 1400,
+    "image": "https://images.unsplash.com/photo-1616781434243-b972f0c687b1?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=870&q=80"
+}
+
+###
+POST http://localhost:3000/api/services
+Content-Type: application/json
+
+{
+    "name": "Fotógrafos",
+    "description": "Fotógrafos que vão registrar os melhores momentos da sua festa.",
+    "price": 3000,
+    "image": "https://images.unsplash.com/photo-1552334823-ca7f70376914?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=870&q=80"
+}
+
+###
+POST http://localhost:3000/api/services
+Content-Type: application/json
+
+{
+    "name": "Decoração",
+    "description": "Escolha a decoração para sua festa, e nós a montamos.",
+    "price": 1400,
+    "image": "https://images.unsplash.com/photo-1478146059778-26028b07395a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=892&q=80"
 }
 
 ###
