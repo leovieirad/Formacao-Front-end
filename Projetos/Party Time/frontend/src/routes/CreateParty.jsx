@@ -79,7 +79,7 @@ const CreateParty = () => {
     <div className="form-page">
       <h2>Crie sua próxima Festa</h2>
       <p>Defina o seu orçamento e escolha os serviços</p>
-      <form onSubmit={(e) => createParty}>
+      <form onSubmit={(e) => createParty(e)}>
         <label>
           <span>Nome da festa:</span>
           <input
