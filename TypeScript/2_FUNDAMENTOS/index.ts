@@ -14,3 +14,18 @@ console.log(typeof y);
 console.log(y);
 
 console.log(y.toPrecision(3));
+
+// 2 -string
+const firstName: string = "Leo";
+
+console.log(firstName.toUpperCase());
+
+let fullName: string;
+
+const lastName: string = "Vieira";
+
+fullName = firstName + " " + lastName;
+
+console.log(fullName);
+
+console.log(typeof fullName);
