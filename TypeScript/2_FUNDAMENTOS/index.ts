@@ -48,3 +48,4 @@ let inf = "Teste";
 // ann = 1
 // inf = 1
 
+console.log("Testando");

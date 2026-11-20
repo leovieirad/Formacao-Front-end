@@ -1,4 +1,5 @@
 "use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
 // 1 - numbers
 let x = 10;
 console.log(x);
@@ -22,3 +23,10 @@ console.log(a);
 console.log(typeof a);
 a = true;
 console.log(a);
+// 4 - inference e annotation
+let ann = "Teste";
+let inf = "Teste";
+// ann = 1
+// inf = 1
+console.log("Testando");
+//# sourceMappingURL=index.js.map
