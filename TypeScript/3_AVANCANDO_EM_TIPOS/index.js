@@ -13,4 +13,9 @@ nums.push(400);
 console.log(nums);
 // nums.push("teste");
 console.log(nums[0]);
+// 3 - any
+const arr1 = [1, "teste", true, [], { nome: "Leo" }];
+console.log(arr1);
+arr1.push([1, 2, 3]);
+console.log(arr1);
 //# sourceMappingURL=index.js.map
