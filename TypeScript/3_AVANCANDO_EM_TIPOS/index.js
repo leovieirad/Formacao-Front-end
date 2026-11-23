@@ -118,4 +118,9 @@ let n;
 n = 1000n;
 console.log(n);
 console.log(n + 100n);
+// 18 - symbol
+let symbolA = Symbol("a");
+let symbolB = Symbol("a");
+console.log(symbolA == symbolB);
+console.log(symbolA === symbolB);
 //# sourceMappingURL=index.js.map
