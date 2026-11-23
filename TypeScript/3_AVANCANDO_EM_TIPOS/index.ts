@@ -143,10 +143,27 @@ function showCoords(obj: Point) {
   console.log(`X: ${obj.x} Y: ${obj.y} Z: ${obj.z}`);
 }
 
-const coordObj: Point = { x: 10,
-  y: 15,
-  z: 20,
-};
+const coordObj: Point = { x: 10, y: 15, z: 20 };
 
 showCoords(coordObj);
 
+// 14 - interface x type alias
+interface Person {
+  name: string;
+}
+
+interface Person {
+  age: number;
+}
+
+const somePerson: Person = { name: "Leo", age: 21 };
+
+console.log(somePerson);
+
+type PersonType = {
+  name: string;
+};
+
+// type PersonType = {
+//   age: number;
+// };

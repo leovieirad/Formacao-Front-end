@@ -93,9 +93,11 @@ showId(123);
 function showCoords(obj) {
     console.log(`X: ${obj.x} Y: ${obj.y} Z: ${obj.z}`);
 }
-const coordObj = { x: 10,
-    y: 15,
-    z: 20,
-};
+const coordObj = { x: 10, y: 15, z: 20 };
 showCoords(coordObj);
+const somePerson = { name: "Leo", age: 21 };
+console.log(somePerson);
+// type PersonType = {
+//   age: number;
+// };
 //# sourceMappingURL=index.js.map
