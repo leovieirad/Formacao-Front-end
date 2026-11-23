@@ -67,4 +67,12 @@ function advancedGreeting(firstName, lastName) {
 }
 console.log(advancedGreeting("Leo", "Vieira"));
 console.log(advancedGreeting("Leo"));
+// 10 - union type
+function showBalance(balance) {
+    console.log(`O saldo da conta é R$${balance}`);
+}
+showBalance(1000);
+showBalance("1000");
+// showBalance(true);
+const arr2 = [1, "teste", true];
 //# sourceMappingURL=index.js.map

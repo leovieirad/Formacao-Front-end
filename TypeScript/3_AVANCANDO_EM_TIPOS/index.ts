@@ -97,3 +97,14 @@ function advancedGreeting(firstName: string, lastName?: string) {
 
 console.log(advancedGreeting("Leo", "Vieira"));
 console.log(advancedGreeting("Leo"));
+
+// 10 - union type
+function showBalance(balance: string | number) {
+  console.log(`O saldo da conta é R$${balance}`);
+}
+
+showBalance(1000);
+showBalance("1000");
+// showBalance(true);
+
+const arr2: Array<number | string | boolean> = [1, "teste", true];
