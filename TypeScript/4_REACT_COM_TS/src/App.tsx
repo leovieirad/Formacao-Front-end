@@ -1,5 +1,8 @@
 import React from "react";
 
+// 4 - importação de componentes
+import FirstComponent from "./components/FirstComponent";
+
 function App() {
   // 1 - variáveis
   const name: string = "Leo";
@@ -18,6 +21,7 @@ function App() {
       <h2>Idade: {age}</h2>
       {isWorking && <p>Está trabalhando!</p>}
       <h3>{userGreeting(name)}</h3>
+      <FirstComponent />
     </div>
   );
 }
