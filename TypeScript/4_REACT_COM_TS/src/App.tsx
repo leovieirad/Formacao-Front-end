@@ -3,6 +3,10 @@ import React from "react";
 // 4 - importação de componentes
 import FirstComponent from "./components/FirstComponent";
 
+// 5 - desestruturação de props
+import SecondComponent from "./components/SecondComponent";
+import Destructuring from "./components/Destructuring";
+
 function App() {
   // 1 - variáveis
   const name: string = "Leo";
@@ -22,6 +26,19 @@ function App() {
       {isWorking && <p>Está trabalhando!</p>}
       <h3>{userGreeting(name)}</h3>
       <FirstComponent />
+      <SecondComponent name="Leo" />
+      <Destructuring
+        title="Primeiro post"
+        content="Algum conteúdo"
+        commentsQty={10}
+        tags={["ts", "js"]}
+      />
+      <Destructuring
+        title="Segundo post"
+        content="Outro conteúdo"
+        commentsQty={5}
+        tags={["react", "ts"]}
+      />
     </div>
   );
 }
