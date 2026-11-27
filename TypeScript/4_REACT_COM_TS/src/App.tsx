@@ -11,6 +11,9 @@ import Destructuring, { Category } from "./components/Destructuring";
 import State from "./components/State";
 import { type } from "os";
 
+// 10 - utilizando contexto 
+import Context from "./components/Context";
+
 // 8 - type
 type textOrNull = string | null;
 
@@ -78,6 +81,7 @@ function App() {
         <State />
         {myText && <p>Tem texto na variável</p>}
         {mySecondText && <p>Tem texto na variável</p>}
+        <Context />
       </div>
     </AppContext.Provider>
   );
