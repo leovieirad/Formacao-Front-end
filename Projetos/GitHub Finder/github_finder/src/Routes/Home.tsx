@@ -1,11 +1,23 @@
-import Search from "../components/search";
+import { type UserProps } from "../types/user";
 
-Search;
+import Search from "../components/Search";
+
+import { useState } from "react";
 
 const Home = () => {
+  const [user, setUser] = useState<UserProps | null>(null);
+
+  const loadUser = async (username: string) => {
+    const res = await fetch(`https://api.github.com/users/${username}`);
+
+    const data = await res.json();
+
+    console.log(data);
+  };
+
   return (
     <div>
-      <Search />
+      <Search loadUser={loadUser} />
     </div>
   );
 };
