@@ -5,7 +5,7 @@ import User from "../components/User";
 import Error from "../components/Error";
 
 import { useState } from "react";
-import Loader from "../components/loader";
+import Loader from "../components/Loader";
 
 const Home = () => {
   const [user, setUser] = useState<UserProps | null>(null);

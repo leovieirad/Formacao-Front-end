@@ -12,7 +12,7 @@ import classes from "./Repos.module.css";
 const Repos = () => {
   const { username } = useParams();
 
-  const { repos, setRepos } = useState<RepoProps[] | [] | null>(null);
+  const [repos, setRepos] = useState<RepoProps[] | null>(null);   
 
   const [isLoading, setIsLoading] = useState(false);
 
@@ -26,7 +26,13 @@ const Repos = () => {
 
       setIsLoading(false);
 
-      setRepos(data);
+      let orderedRepos = data.sort(
+        (a: RepoProps, b: RepoProps) => b.stargazers_count - a.stargazers_count,
+      );
+
+      orderedRepos = orderedRepos.slice(0, 5);
+
+      setRepos(orderedRepos);
     };
 
     if (username) {

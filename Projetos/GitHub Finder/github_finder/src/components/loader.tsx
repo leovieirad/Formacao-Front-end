@@ -2,7 +2,7 @@ import { FaSpinner } from "react-icons/fa";
 
 import classes from "./Loader.module.css";
 
-const loader = () => {
+const Loader = () => {
   return (
     <>
       <FaSpinner className={classes.loader} />
@@ -10,4 +10,4 @@ const loader = () => {
   );
 };
 
-export default loader;
+export default Loader;

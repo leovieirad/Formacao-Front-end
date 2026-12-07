@@ -5,26 +5,23 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
   gap: 1.2rem;
+  width: 100%;
 }
 
-.user {
+.avatar {
   width: 140px;
   height: 140px;
   border: 4px solid #644aff;
   border-radius: 50%;
+  object-fit: cover;
 }
 
 .location {
   display: flex;
   align-items: center;
   gap: 0.4rem;
-}
-
-.location {
-  fill: #4ed8c7;
-  font-size: 1.5rem;
+  color: #4ed8c7;
 }
 
 .location span {
@@ -34,16 +31,18 @@
 
 .stats {
   display: flex;
+  justify-content: center;
+  width: 100%;
 }
 
-.stats div {
+.stats > div {
   padding: 0 1rem;
   display: flex;
-  flex-direction: column;
-  gap: 0.4rem;
+  align-items: center;
+  gap: 0.5rem;
 }
 
-.stats div:first-child {
+.stats > div:first-child {
   border-right: 1px solid #9da5d1;
 }
 

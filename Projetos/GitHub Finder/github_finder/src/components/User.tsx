@@ -15,7 +15,7 @@ const User = ({
 }: UserProps) => {
   return (
     <div className={classes.user}>
-      <img src={avatar_url} alt={login} />
+      <img className={classes.avatar} src={avatar_url} alt={`Avatar de ${login}`} />
       <h2>{login}</h2>
       {location && (
         <p className={classes.location}>
@@ -24,12 +24,14 @@ const User = ({
         </p>
       )}
       <div className={classes.stats}>
-        <p>Seguidores:</p>
-        <p className={classes.number}>{followers}</p>
-      </div>
-      <div>
-        <p>Seguindo:</p>
-        <p className={classes.number}>{following}</p>
+        <div>
+          <p>Seguidores</p>
+          <p className={classes.number}>{followers}</p>
+        </div>
+        <div>
+          <p>Seguindo</p>
+          <p className={classes.number}>{following}</p>
+        </div>
       </div>
       <Link to={`/repos/${login}`}>Ver melhores projetos</Link>
     </div>

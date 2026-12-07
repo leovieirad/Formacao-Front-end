@@ -1,0 +1,172 @@
+{
+  "planHash": "cc8fb6d9d8ca7eef923bc8b4056cddc8042f537a3b92b31eb27ca6afa5d7ca4d",
+  "phase": "standalone",
+  "recordedAtUtc": "2026-12-07T19:08:34.8277920Z",
+  "retryCount": 1,
+  "resetBaseline": false,
+  "complete": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 0,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "builds",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": false,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 2,
+        "outputSample": "npm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm. See \u0060npm help npmrc\u0060 for supported config options.\r\n\r\n\u003E github_finder@0.0.0 build\r\n\u003E tsc -b \u0026\u0026 vite build\r\n\r\nsrc/components/Error.tsx(1,1): error TS6133: \u0027React\u0027 is declared but its value is never read.\r\nsrc/Routes/Repos.tsx(1,32): error TS1261: Already included file name \u0027D:/Projetos/Forma\u00E7\u00E3o Front-end/Forma\u00E7\u00E3o-Front-end/Projetos/GitHub Finder/github_finder/src/types/Repo.ts\u0027 differs from file name \u0027D:/Projetos/Forma\u00E7\u00E3o Front-end/Forma\u00E7\u00E3o-Front-end/Projetos/GitHub Finder/github_finder/src/types/repo.ts\u0027 only in casing.\r\n  The file is in the program because:\r\n    Imported via \u0022../types/Repo.ts\u0022 from file \u0027D:/Projetos/Forma\u00E7\u00E3o Front-end/Forma\u00E7\u00E3o-Front-end/Projetos/GitHub Finder/github_finder/src/Routes/Repos.tsx\u0027\r\n    Imported via \u0022../types/Repo\u0022 from file \u0027D:/Projetos/Forma\u00E7\u00E3o Front-end/Forma\u00E7\u00E3o-Front-end/Projetos/GitHub Finder/github_finder/src/components/Repo.tsx\u0027\r\n    Matched by include pattern \u0027src\u0027 in \u0027D:/Projetos/Forma\u00E7\u00E3o Front-end/Forma\u00E7\u00E3o-Front-end/Projetos/GitHub Finder/github_finder/tsconfig.app.json\u0027\r\n",
+        "durationMs": 2250
+      },
+      {
+        "name": "lint-passes",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "npm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm. See \u0060npm help npmrc\u0060 for supported config options.\r\n\r\n\u003E github_finder@0.0.0 lint\r\n\u003E eslint .\r\n\r\n\r\nD:\\Projetos\\Forma\u00E7\u00E3o Front-end\\Forma\u00E7\u00E3o-Front-end\\Projetos\\GitHub Finder\\github_finder\\src\\Routes\\Repos.tsx\r\n  41:6  warning  React Hook useEffect has a missing dependency: \u0027username\u0027. Either include it or remove the dependency array  react-hooks/exhaustive-deps\r\n\r\n\u2716 1 problem (0 errors, 1 warning)\r\n\r\n",
+        "durationMs": 5690
+      },
+      {
+        "name": "tests-pass",
+        "kind": "process",
+        "verificationMethod": "test-results",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "npm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm. See \u0060npm help npmrc\u0060 for supported config options.\r\n\r\n\u003E github_finder@0.0.0 test\r\n\u003E vitest run\r\n\r\n\r\n RUN  v5.1.2 D:/Projetos/Forma\u00E7\u00E3o Front-end/Forma\u00E7\u00E3o-Front-end/Projetos/GitHub Finder/github_finder\r\n\r\n\r\n Test Files  1 passed (1)\r\n      Tests  2 passed (2)\r\n   Start at  16:08:32\r\n   Duration  256ms (transform 45%, import 39%, worker 10%, tests 6%)\r\n\r\n",
+        "durationMs": 1774,
+        "testResults": {
+          "testFramework": "vitest",
+          "runnerDetectedFrom": "package_json",
+          "testsTotal": 2,
+          "testsPassed": 2,
+          "testsFailed": 0,
+          "testsSkipped": 0,
+          "parseFailed": false
+        }
+      },
+      {
+        "name": "home-serves",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!doctype html\u003E\n\u003Chtml lang=\u0022pt-BR\u0022\u003E\n  \u003Chead\u003E\n    \u003Cscript type=\u0022module\u0022\u003Eimport { injectIntoGlobalHook } from \u0022/@react-refresh\u0022;\ninjectIntoGlobalHook(window);\nwindow.$RefreshReg$ = () =\u003E {};\nwindow.$RefreshSig$ = () =\u003E (type) =\u003E type;\u003C/script\u003E\n\n    \u003Cscript type=\u0022module\u0022 src=\u0022/@vite/client\u0022\u003E\u003C/script\u003E\n\n    \u003Cmeta charset=\u0022UTF-8\u0022 /\u003E\n    \u003Clink rel=\u0022icon\u0022 type=\u0022image/svg\u002Bxml\u0022 href=\u0022/favicon.svg\u0022 /\u003E\n    \u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1.0\u0022 /\u003E\n    \u003Ctitle\u003EGitHub Finder\u003C/title\u003E\n    \u003Clink rel=\u0022preconnect\u0022 href=\u0022https://fonts.googleapis.com\u0022 /\u003E\n    \u003Clink rel=\u0022preconnect\u0022 href=\u0022https://fonts.gstatic.com\u0022 crossorigin /\u003E\n    \u003Clink\n      href=\u0022https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900\u0026display=swap\u0022\n      rel=\u0022stylesheet\u0022\n    /\u003E\n  \u003C/head\u003E\n  \u003Cbody\u003E\n    \u003Cdiv id=\u0022root\u0022\u003E\u003C/div\u003E\n    \u003Cscript type=\u0022module\u0022 src=\u0022/src/main.tsx\u0022\u003E\u003C/script\u003E\n    \u003Cscript type=\u0022module\u0022 src=\u0022/index.html?html-proxy\u0026amp;index=0.js\u0022\u003E\u003C/script\u003E\n  \u003C/body\u003E\n\u003C/html\u003E\n\n--- server output ---\nnpm warn Unknown env config \u0022scripts-prepend-node-path\u0022. This will stop working in the next major version of npm. See \u0060npm help npmrc\u0060 for supported config options.\r\n\r\n\u003E github_finder@0.0.0 dev\r\n\u003E vite --host 127.0.0.1\r\n\r\n\r\n  \u001B[32m\u001B[1mVITE\u001B[22m v8.4.1\u001B[39m  \u001B[2mready in \u001B[0m\u001B[1m731\u001B[22m\u001B[2m\u001B[0m ms\u001B[22m\r\n\r\n  \u001B[32m\u279C\u001B[39m  \u001B[1mLocal\u001B[22m:   \u001B[36mhttp://127.0.0.1:\u001B[1m5173\u001B[22m/\u001B[39m\r\n",
+        "durationMs": 1639
+      }
+    ],
+    "executions": [
+      {
+        "source": "builds",
+        "resolvedExecutable": "D:\\Programas\\npm.cmd",
+        "args": [
+          "run",
+          "build"
+        ],
+        "cwd": "D:\\Projetos\\Forma\u00E7\u00E3o Front-end\\Forma\u00E7\u00E3o-Front-end\\Projetos\\GitHub Finder\\github_finder",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "D:\\Programas\\node.EXE",
+        "nodeVersion": "v24.14.0",
+        "packageManager": "npm",
+        "packageManagerExecutable": "D:\\Programas\\npm.cmd",
+        "packageManagerVersion": "11.11.1",
+        "cleanup": {
+          "RootProcessId": 5444,
+          "Completed": true,
+          "ProcessesObserved": 7,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "lint-passes",
+        "resolvedExecutable": "D:\\Programas\\npm.cmd",
+        "args": [
+          "run",
+          "lint"
+        ],
+        "cwd": "D:\\Projetos\\Forma\u00E7\u00E3o Front-end\\Forma\u00E7\u00E3o-Front-end\\Projetos\\GitHub Finder\\github_finder",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "D:\\Programas\\node.EXE",
+        "nodeVersion": "v24.14.0",
+        "packageManager": "npm",
+        "packageManagerExecutable": "D:\\Programas\\npm.cmd",
+        "packageManagerVersion": "11.11.1",
+        "cleanup": {
+          "RootProcessId": 8052,
+          "Completed": true,
+          "ProcessesObserved": 7,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "tests-pass",
+        "resolvedExecutable": "D:\\Programas\\npm.cmd",
+        "args": [
+          "test"
+        ],
+        "cwd": "D:\\Projetos\\Forma\u00E7\u00E3o Front-end\\Forma\u00E7\u00E3o-Front-end\\Projetos\\GitHub Finder\\github_finder",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "D:\\Programas\\node.EXE",
+        "nodeVersion": "v24.14.0",
+        "packageManager": "npm",
+        "packageManagerExecutable": "D:\\Programas\\npm.cmd",
+        "packageManagerVersion": "11.11.1",
+        "cleanup": {
+          "RootProcessId": 16692,
+          "Completed": true,
+          "ProcessesObserved": 9,
+          "ProcessesTerminated": 1,
+          "Failure": null
+        }
+      },
+      {
+        "source": "home-serves",
+        "resolvedExecutable": "D:\\Programas\\npm.cmd",
+        "args": [
+          "run",
+          "dev",
+          "--",
+          "--host",
+          "127.0.0.1"
+        ],
+        "cwd": "D:\\Projetos\\Forma\u00E7\u00E3o Front-end\\Forma\u00E7\u00E3o-Front-end\\Projetos\\GitHub Finder\\github_finder",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32",
+        "nodeExecutable": "D:\\Programas\\node.EXE",
+        "nodeVersion": "v24.14.0",
+        "packageManager": "npm",
+        "packageManagerExecutable": "D:\\Programas\\npm.cmd",
+        "packageManagerVersion": "11.11.1",
+        "cleanup": {
+          "RootProcessId": 3728,
+          "Completed": true,
+          "ProcessesObserved": 7,
+          "ProcessesTerminated": 5,
+          "Failure": null
+        }
+      }
+    ]
+  }
+}
