@@ -5,6 +5,7 @@ import { useParams } from "react-router-dom";
 
 import BackBtn from "../components/BackBtn.tsx";
 import Loader from "../components/Loader.tsx";
+import Repo from "../components/Repo.tsx";
 
 import classes from "./Repos.module.css";
 
@@ -45,7 +46,7 @@ const Repos = () => {
       {repos && repos.length > 0 && (
         <div>
           {repos.map((repo: RepoProps) => (
-            <p>{repo.name}</p>
+            <Repo key={repo.name} {...repo} />
           ))}
         </div>
       )}
